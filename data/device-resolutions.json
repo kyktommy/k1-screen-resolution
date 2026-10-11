@@ -589,6 +589,76 @@
     "aiFields": null
   },
   {
+    "device": "iPhone 18 Pro",
+    "company": "Apple",
+    "releaseYear": 2026,
+    "screenResolution": "1206x2622",
+    "safeMarginResolution": "402x778",
+    "inAppBrowserResolution": "402x774",
+    "logicalResolution": "402x874",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.apple.com/iphone-18-pro/specs/",
+      "https://support.apple.com/en-us/148590",
+      "https://www.ios-resolution.com/",
+      "https://useyourloaf.com/blog/iphone-17-screen-sizes/",
+      "https://web.dev/blog/viewport-units",
+      "https://developer.mozilla.org/en-US/docs/Web/CSS/length#relative_length_units_based_on_viewport"
+    ],
+    "coverDisplay": null,
+    "aiFields": null
+  },
+  {
+    "device": "iPhone 18 Pro Max",
+    "company": "Apple",
+    "releaseYear": 2026,
+    "screenResolution": "1320x2868",
+    "safeMarginResolution": "440x860",
+    "inAppBrowserResolution": "440x856",
+    "logicalResolution": "440x956",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.apple.com/iphone-18-pro/specs/",
+      "https://support.apple.com/en-us/148591",
+      "https://www.ios-resolution.com/",
+      "https://useyourloaf.com/blog/iphone-17-screen-sizes/",
+      "https://web.dev/blog/viewport-units",
+      "https://developer.mozilla.org/en-US/docs/Web/CSS/length#relative_length_units_based_on_viewport"
+    ],
+    "coverDisplay": null,
+    "aiFields": null
+  },
+  {
+    "device": "iPhone Duo",
+    "company": "Apple",
+    "releaseYear": 2026,
+    "screenResolution": "1878x2670",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "626x790",
+    "logicalResolution": "626x890",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.apple.com/iphone-duo/specs/",
+      "https://www.gsmarena.com/apple_iphone_duo_fold-13804.php",
+      "https://www.webmobilefirst.com/en/devices/apple-iphone-duo-unfolded-2026/",
+      "https://www.webmobilefirst.com/en/devices/apple-iphone-duo-folded-2026/",
+      "https://web.dev/blog/viewport-units",
+      "https://developer.mozilla.org/en-US/docs/Web/CSS/length#relative_length_units_based_on_viewport"
+    ],
+    "coverDisplay": {
+      "screenResolution": "1398x2034",
+      "logicalResolution": "466x678",
+      "pixelRatio": 3
+    },
+    "aiFields": [
+      "coverLogicalResolution",
+      "coverPixelRatio",
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
     "device": "Asus ROG Phone 6",
     "company": "Asus",
     "releaseYear": 2022,
@@ -1058,6 +1128,117 @@
     "aiFields": null
   },
   {
+    "device": "Google Pixel 10a",
+    "company": "Google",
+    "releaseYear": 2026,
+    "screenResolution": "1080x2424",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "412x867",
+    "logicalResolution": "412x923",
+    "pixelRatio": 2.625,
+    "sources": [
+      "https://store.google.com/product/pixel_10a_specs?hl=en-US",
+      "https://www.gsmarena.com/google_pixel_10a_5g-14474.php",
+      "gemini"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
+    "device": "Google Pixel 11",
+    "company": "Google",
+    "releaseYear": 2026,
+    "screenResolution": "1080x2424",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "412x867",
+    "logicalResolution": "412x923",
+    "pixelRatio": 2.625,
+    "sources": [
+      "https://store.google.com/product/pixel_11_specs?hl=en-US",
+      "https://www.gsmarena.com/google_pixel_11_5g-14799.php",
+      "gemini"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
+    "device": "Google Pixel 11 Pro",
+    "company": "Google",
+    "releaseYear": 2026,
+    "screenResolution": "1280x2856",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "427x896",
+    "logicalResolution": "427x952",
+    "pixelRatio": 3,
+    "sources": [
+      "https://store.google.com/product/pixel_11_pro_specs?hl=en-US",
+      "https://www.gsmarena.com/google_pixel_11_pro_5g-14801.php",
+      "gemini"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
+    "device": "Google Pixel 11 Pro Fold",
+    "company": "Google",
+    "releaseYear": 2026,
+    "screenResolution": "2076x2152",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "1038x1020",
+    "logicalResolution": "1038x1076",
+    "pixelRatio": 2,
+    "sources": [
+      "https://store.google.com/product/pixel_11_pro_fold_specs?hl=en-US",
+      "https://www.gsmarena.com/google_pixel_11_pro_fold-14874.php",
+      "gemini"
+    ],
+    "coverDisplay": {
+      "screenResolution": "1080x2342",
+      "logicalResolution": "360x781",
+      "pixelRatio": 3
+    },
+    "aiFields": [
+      "coverLogicalResolution",
+      "coverPixelRatio",
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
+    "device": "Google Pixel 11 Pro XL",
+    "company": "Google",
+    "releaseYear": 2026,
+    "screenResolution": "1344x2992",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "448x941",
+    "logicalResolution": "448x997",
+    "pixelRatio": 3,
+    "sources": [
+      "https://store.google.com/product/pixel_11_pro_specs?hl=en-US",
+      "https://www.gsmarena.com/google_pixel_11_pro_xl_5g-14800.php",
+      "gemini"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
     "device": "Honor Magic4 Pro",
     "company": "Honor",
     "releaseYear": 2022,
@@ -1368,6 +1549,48 @@
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
+    "device": "Honor 500",
+    "company": "Honor",
+    "releaseYear": 2025,
+    "screenResolution": "1264x2736",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "421x856",
+    "logicalResolution": "421x912",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.honor.com/global/news/honor-500-launch/",
+      "https://www.gsmarena.com/honor_500_5g-14296.php",
+      "gemini"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
+    "device": "Honor 500 Pro",
+    "company": "Honor",
+    "releaseYear": 2025,
+    "screenResolution": "1264x2736",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "421x856",
+    "logicalResolution": "421x912",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.honor.com/global/news/honor-500-launch/",
+      "https://m.gsmarena.com/honor_500_pro_(china)-ampp-14294.php",
+      "gemini"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
     "device": "Honor Magic V5",
     "company": "Honor",
     "releaseYear": 2025,
@@ -1429,6 +1652,33 @@
     ],
     "coverDisplay": null,
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Honor Magic V6",
+    "company": "Honor",
+    "releaseYear": 2026,
+    "screenResolution": "2172x2352",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "724x728",
+    "logicalResolution": "724x784",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.honor.com/global/phones/honor-magic-v6/spec/",
+      "https://www.gsmarena.com/honor_magic_v6_5g-14518.php",
+      "gemini"
+    ],
+    "coverDisplay": {
+      "screenResolution": "1080x2420",
+      "logicalResolution": "360x807",
+      "pixelRatio": 3
+    },
+    "aiFields": [
+      "coverLogicalResolution",
+      "coverPixelRatio",
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
   },
   {
     "device": "Honor Magic8 RSR Porsche Design",
@@ -1849,6 +2099,33 @@
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
+    "device": "Huawei Mate X7",
+    "company": "Huawei",
+    "releaseYear": 2025,
+    "screenResolution": "2210x2416",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "1105x1152",
+    "logicalResolution": "1105x1208",
+    "pixelRatio": 2,
+    "sources": [
+      "https://consumer.huawei.com/en/phones/mate-x7/specs/",
+      "https://www.gsmarena.com/huawei_mate_x7_5g-14314.php",
+      "gemini"
+    ],
+    "coverDisplay": {
+      "screenResolution": "1080x2444",
+      "logicalResolution": "540x1222",
+      "pixelRatio": 2
+    },
+    "aiFields": [
+      "coverLogicalResolution",
+      "coverPixelRatio",
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
     "device": "Huawei Pura 80 Pro",
     "company": "Huawei",
     "releaseYear": 2025,
@@ -1864,6 +2141,32 @@
     ],
     "coverDisplay": null,
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Huawei Mate XT 2 Ultimate",
+    "company": "Huawei",
+    "releaseYear": 2026,
+    "screenResolution": "2232x3184",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "1116x1536",
+    "logicalResolution": "1116x1592",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/huawei_mate_xt_2_ultimate_5g-14929.php",
+      "gemini"
+    ],
+    "coverDisplay": {
+      "screenResolution": "1140x2442",
+      "logicalResolution": "570x1221",
+      "pixelRatio": 2
+    },
+    "aiFields": [
+      "coverLogicalResolution",
+      "coverPixelRatio",
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
   },
   {
     "device": "Huawei Pura 90 Pro",
@@ -2212,6 +2515,87 @@
     "aiFields": null
   },
   {
+    "device": "Motorola Razr 70",
+    "company": "Motorola",
+    "releaseYear": 2026,
+    "screenResolution": "1080x2640",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "412x950",
+    "logicalResolution": "412x1006",
+    "pixelRatio": 2.625,
+    "sources": [
+      "https://www.gsmarena.com/motorola_razr_70-14643.php",
+      "https://www.gsmarena.com/motorola_unveils_the_2026_razr_70_razr_70_plus_and_razr_70_ultra-news-72612.php",
+      "gemini"
+    ],
+    "coverDisplay": {
+      "screenResolution": "1056x1066",
+      "logicalResolution": "402x406",
+      "pixelRatio": 2.625
+    },
+    "aiFields": [
+      "coverLogicalResolution",
+      "coverPixelRatio",
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
+    "device": "Motorola Razr 70 Plus",
+    "company": "Motorola",
+    "releaseYear": 2026,
+    "screenResolution": "1084x2640",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "413x950",
+    "logicalResolution": "413x1006",
+    "pixelRatio": 2.625,
+    "sources": [
+      "https://www.gsmarena.com/motorola_razr_70_plus-14642.php",
+      "https://www.gsmarena.com/motorola_unveils_the_2026_razr_70_razr_70_plus_and_razr_70_ultra-news-72612.php",
+      "gemini"
+    ],
+    "coverDisplay": {
+      "screenResolution": "1080x1272",
+      "logicalResolution": "412x485",
+      "pixelRatio": 2.625
+    },
+    "aiFields": [
+      "coverLogicalResolution",
+      "coverPixelRatio",
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
+    "device": "Motorola Razr 70 Ultra",
+    "company": "Motorola",
+    "releaseYear": 2026,
+    "screenResolution": "1224x2992",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "408x941",
+    "logicalResolution": "408x997",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.gsmarena.com/motorola_razr_70_ultra-14641.php",
+      "https://www.gsmarena.com/motorola_unveils_the_2026_razr_70_razr_70_plus_and_razr_70_ultra-news-72612.php",
+      "gemini"
+    ],
+    "coverDisplay": {
+      "screenResolution": "1080x1272",
+      "logicalResolution": "360x424",
+      "pixelRatio": 3
+    },
+    "aiFields": [
+      "coverLogicalResolution",
+      "coverPixelRatio",
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
     "device": "Nothing Phone 1",
     "company": "Nothing",
     "releaseYear": 2022,
@@ -2376,6 +2760,66 @@
     ],
     "coverDisplay": null,
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Nothing Phone 4a",
+    "company": "Nothing",
+    "releaseYear": 2026,
+    "screenResolution": "1224x2720",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "408x851",
+    "logicalResolution": "408x907",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.gsmarena.com/nothing_phone_(4a)_5g-14503.php",
+      "gemini"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
+    "device": "Nothing Phone 4a Pro",
+    "company": "Nothing",
+    "releaseYear": 2026,
+    "screenResolution": "1260x2800",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "420x877",
+    "logicalResolution": "420x933",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.gsmarena.com/nothing_phone_(4a)_pro_5g-14529.php",
+      "gemini"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
+    "device": "Nothing Phone 4b",
+    "company": "Nothing",
+    "releaseYear": 2026,
+    "screenResolution": "1080x2344",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "412x837",
+    "logicalResolution": "412x893",
+    "pixelRatio": 2.625,
+    "sources": [
+      "https://www.gsmarena.com/nothing_phone_(4b)_5g-14781.php",
+      "gemini"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
   },
   {
     "device": "OnePlus Nord 2T",
@@ -2566,6 +3010,27 @@
     ],
     "coverDisplay": null,
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "OnePlus Nord 6",
+    "company": "OnePlus",
+    "releaseYear": 2026,
+    "screenResolution": "1272x2772",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "424x868",
+    "logicalResolution": "424x924",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.oneplus.com/global/nord-6/specs",
+      "https://www.gsmarena.com/oneplus_nord_6_5g-14558.php",
+      "gemini"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
   },
   {
     "device": "Oppo Find N2",
@@ -2940,6 +3405,47 @@
     ]
   },
   {
+    "device": "Oppo Reno 15",
+    "company": "Oppo",
+    "releaseYear": 2026,
+    "screenResolution": "1256x2760",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "419x864",
+    "logicalResolution": "419x920",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.oppo.com/en/smartphones/series-reno/reno15/specs/",
+      "https://www.gsmarena.com/oppo_reno15_5g_(global)-14395.php",
+      "gemini"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
+    "device": "Oppo Reno 15 Pro",
+    "company": "Oppo",
+    "releaseYear": 2026,
+    "screenResolution": "1216x2640",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "405x824",
+    "logicalResolution": "405x880",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.gsmarena.com/oppo_reno15_pro_5g_(global)-14394.php",
+      "gemini"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
     "device": "Realme 10",
     "company": "Realme",
     "releaseYear": 2022,
@@ -3173,6 +3679,26 @@
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
+    "device": "Realme GT 8",
+    "company": "Realme",
+    "releaseYear": 2025,
+    "screenResolution": "1440x3136",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "412x840",
+    "logicalResolution": "412x896",
+    "pixelRatio": 3.5,
+    "sources": [
+      "https://www.gsmarena.com/realme_gt8_5g_(china)-14246.php",
+      "gemini"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
     "device": "Realme GT 8 Pro",
     "company": "Realme",
     "releaseYear": 2025,
@@ -3187,6 +3713,46 @@
     ],
     "coverDisplay": null,
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Realme 16 Pro",
+    "company": "Realme",
+    "releaseYear": 2026,
+    "screenResolution": "1272x2772",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "424x868",
+    "logicalResolution": "424x924",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.gsmarena.com/realme_16_pro_5g-14400.php",
+      "gemini"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
+    "device": "Realme 16 Pro+",
+    "company": "Realme",
+    "releaseYear": 2026,
+    "screenResolution": "1280x2800",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "427x877",
+    "logicalResolution": "427x933",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.gsmarena.com/realme_16_pro+_5g-14363.php",
+      "gemini"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
   },
   {
     "device": "Samsung Galaxy S22",
@@ -3600,6 +4166,33 @@
     "aiFields": ["coverLogicalResolution", "coverPixelRatio"]
   },
   {
+    "device": "Samsung Galaxy Z TriFold",
+    "company": "Samsung",
+    "releaseYear": 2025,
+    "screenResolution": "1584x2160",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "792x1024",
+    "logicalResolution": "792x1080",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.samsung.com/us/smartphones/galaxy-z-trifold/",
+      "https://m.gsmarena.com/samsung_galaxy_z_trifold_5g-14292.php",
+      "gemini"
+    ],
+    "coverDisplay": {
+      "screenResolution": "1080x2520",
+      "logicalResolution": "412x960",
+      "pixelRatio": 2.625
+    },
+    "aiFields": [
+      "coverLogicalResolution",
+      "coverPixelRatio",
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
     "device": "Samsung Galaxy A37",
     "company": "Samsung",
     "releaseYear": 2026,
@@ -3651,6 +4244,27 @@
     ],
     "coverDisplay": null,
     "aiFields": null
+  },
+  {
+    "device": "Samsung Galaxy S26 FE",
+    "company": "Samsung",
+    "releaseYear": 2026,
+    "screenResolution": "1080x2340",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "412x835",
+    "logicalResolution": "412x891",
+    "pixelRatio": 2.625,
+    "sources": [
+      "https://news.samsung.com/global/samsung-galaxy-s26-fe-delivering-the-latest-flagship-experience-focused-on-what-matters-most",
+      "https://www.gsmarena.com/samsung_galaxy_s26_fe_5g-14870.php",
+      "gemini"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
   },
   {
     "device": "Samsung Galaxy S26 Ultra",
@@ -3735,6 +4349,33 @@
       "screenResolution": "1248x1972",
       "logicalResolution": "412x651",
       "pixelRatio": 3.0
+    },
+    "aiFields": [
+      "coverLogicalResolution",
+      "coverPixelRatio",
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
+    "device": "Samsung Galaxy Z Fold8 Ultra",
+    "company": "Samsung",
+    "releaseYear": 2026,
+    "screenResolution": "2256x2504",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "940x987",
+    "logicalResolution": "940x1043",
+    "pixelRatio": 2.4,
+    "sources": [
+      "https://news.samsung.com/global/samsung-galaxy-z-fold8-ultra-fold8-and-flip8foldables-perfected-for-every-way-of-living",
+      "https://www.gsmarena.com/samsung_galaxy_z_fold8_ultra_5g-14802.php",
+      "gemini"
+    ],
+    "coverDisplay": {
+      "screenResolution": "1080x2520",
+      "logicalResolution": "412x960",
+      "pixelRatio": 2.625
     },
     "aiFields": [
       "coverLogicalResolution",
@@ -3918,6 +4559,26 @@
     "sources": ["https://en.wikipedia.org/wiki/Sony_Xperia_1_VIII", "gemini"],
     "coverDisplay": null,
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Sony Xperia 10 VIII",
+    "company": "Sony",
+    "releaseYear": 2026,
+    "screenResolution": "1080x2340",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "360x724",
+    "logicalResolution": "360x780",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.gsmarena.com/sony_xperia_10_viii_5g-14894.php",
+      "gemini"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
   },
   {
     "device": "Vivo X80 Pro",
@@ -4219,6 +4880,33 @@
     "aiFields": null
   },
   {
+    "device": "Vivo X Fold6",
+    "company": "Vivo",
+    "releaseYear": 2026,
+    "screenResolution": "2312x2504",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "771x779",
+    "logicalResolution": "771x835",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.gsmarena.com/vivo_x_fold6_5g-14748.php",
+      "https://www.gsmarena.com/vivo_x_fold6_camera_and_display_specs_officially_revealed_to_support_teleconverter-news-73267.php",
+      "gemini"
+    ],
+    "coverDisplay": {
+      "screenResolution": "1120x2528",
+      "logicalResolution": "373x843",
+      "pixelRatio": 3
+    },
+    "aiFields": [
+      "coverLogicalResolution",
+      "coverPixelRatio",
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
     "device": "Vivo X300 Ultra",
     "company": "Vivo",
     "releaseYear": 2026,
@@ -4470,6 +5158,27 @@
     "aiFields": null
   },
   {
+    "device": "Xiaomi 17",
+    "company": "Xiaomi",
+    "releaseYear": 2025,
+    "screenResolution": "1220x2656",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "412x841",
+    "logicalResolution": "412x897",
+    "pixelRatio": 2.96,
+    "sources": [
+      "https://www.mi.com/global/product/xiaomi-17/specs/",
+      "https://www.gsmarena.com/xiaomi_17_5g-14134.php",
+      "gemini"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
     "device": "Xiaomi 17 Pro",
     "company": "Xiaomi",
     "releaseYear": 2025,
@@ -4498,6 +5207,26 @@
     "sources": ["https://www.mi.com/global/product/poco-f7/specs/", "gemini"],
     "coverDisplay": null,
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Xiaomi POCO F8 Pro",
+    "company": "Xiaomi",
+    "releaseYear": 2025,
+    "screenResolution": "1156x2510",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "413x840",
+    "logicalResolution": "413x896",
+    "pixelRatio": 2.8,
+    "sources": [
+      "https://www.gsmarena.com/xiaomi_poco_f8_pro_5g-14303.php",
+      "gemini"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
   },
   {
     "device": "Xiaomi Redmi Note 14 Pro",
@@ -4578,5 +5307,68 @@
     ],
     "coverDisplay": null,
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Xiaomi Redmi Note 17",
+    "company": "Xiaomi",
+    "releaseYear": 2026,
+    "screenResolution": "1080x2396",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "412x857",
+    "logicalResolution": "412x913",
+    "pixelRatio": 2.625,
+    "sources": [
+      "https://www.gsmarena.com/xiaomi_redmi_note_17_5g-14846.php",
+      "https://www.gsmarena.com/xiaomi_redmi_note_17_5g_(china)-14798.php",
+      "gemini"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
+    "device": "Xiaomi Redmi Note 17 Pro",
+    "company": "Xiaomi",
+    "releaseYear": 2026,
+    "screenResolution": "1280x2772",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "427x868",
+    "logicalResolution": "427x924",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.gsmarena.com/xiaomi_redmi_note_17_pro_5g-14844.php",
+      "https://www.notebookcheck.net/Xiaomi-Redmi-Note-17-Pro-5G-Reviews-and-Specs.1387127.0.html",
+      "gemini"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
+    "device": "Xiaomi Redmi Note 17 Pro Max",
+    "company": "Xiaomi",
+    "releaseYear": 2026,
+    "screenResolution": "1280x2772",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "427x868",
+    "logicalResolution": "427x924",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.mi.com/global/product/redmi-note-17-pro-max-5g/specs/",
+      "https://www.gsmarena.com/xiaomi_redmi_note_17_pro_max_5g-14845.php",
+      "gemini"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
   }
 ]
