@@ -1,8 +1,3 @@
-list screen resolution in all device since 2022 world-wide:
+### Hosted
 
-- screen resolution
-- application safe margin resolution
-- in app browser resolution
-- logical resolution
-- web pixel ratio
-
+https://k1-screen-resolution.pages.dev/
