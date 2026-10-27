@@ -61,8 +61,13 @@ export function getDisplayName(device: Device): string {
 }
 
 // Base form factor — a foldable is still a "Phone" (or "Tablet"), just also foldable.
+// Android's tablet threshold: smallest width ≥ 600dp. Unfolded inner screens cross it too, so foldables stay phones.
 export function getDeviceType(device: Device): Exclude<DeviceType, "Fold"> {
-  return /ipad|\btab\b/i.test(device.device) ? "Tablet" : "Phone";
+  const wh = parseWH(device.logicalResolution);
+  if (wh && !isFoldable(device)) {
+    return Math.min(wh.w, wh.h) >= 600 ? "Tablet" : "Phone";
+  }
+  return /pad|\btab/i.test(device.device) ? "Tablet" : "Phone";
 }
 
 export function isFoldable(device: Device): boolean {

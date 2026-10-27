@@ -397,6 +397,44 @@
     "aiFields": null
   },
   {
+    "device": "iPad Air 11-inch (2025, M3)",
+    "company": "Apple",
+    "releaseYear": 2025,
+    "screenResolution": "1640x2360",
+    "safeMarginResolution": "820x1136",
+    "inAppBrowserResolution": "820x1080",
+    "logicalResolution": "820x1180",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/apple_ipad_air_11_(2025)-13703.php",
+      "https://www.ios-resolution.com/",
+      "https://gist.github.com/eonist/18be805f94a42b6c5621e07ccbdf1724",
+      "https://web.dev/blog/viewport-units",
+      "https://developer.mozilla.org/en-US/docs/Web/CSS/length#relative_length_units_based_on_viewport"
+    ],
+    "coverDisplay": null,
+    "aiFields": null
+  },
+  {
+    "device": "iPad Air 13-inch (2025, M3)",
+    "company": "Apple",
+    "releaseYear": 2025,
+    "screenResolution": "2048x2732",
+    "safeMarginResolution": "1024x1322",
+    "inAppBrowserResolution": "1024x1266",
+    "logicalResolution": "1024x1366",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/apple_ipad_air_13_(2025)-13704.php",
+      "https://www.ios-resolution.com/",
+      "https://gist.github.com/eonist/18be805f94a42b6c5621e07ccbdf1724",
+      "https://web.dev/blog/viewport-units",
+      "https://developer.mozilla.org/en-US/docs/Web/CSS/length#relative_length_units_based_on_viewport"
+    ],
+    "coverDisplay": null,
+    "aiFields": null
+  },
+  {
     "device": "iPad Pro 11-inch (2025, M5)",
     "company": "Apple",
     "releaseYear": 2025,
@@ -568,6 +606,29 @@
     ],
     "coverDisplay": null,
     "aiFields": null
+  },
+  {
+    "device": "iPad mini (2026, A20 Pro)",
+    "company": "Apple",
+    "releaseYear": 2026,
+    "screenResolution": "1512x2316",
+    "safeMarginResolution": "756x1114",
+    "inAppBrowserResolution": "756x1058",
+    "logicalResolution": "756x1158",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.apple.com/ipad-mini/specs/",
+      "https://www.apple.com/newsroom/2026/10/apple-gives-ipad-mini-its-biggest-update-ever/",
+      "https://www.gsmarena.com/apple_ipad_mini_(2026)-15039.php",
+      "https://www.gsmarena.com/the_oled_ipad_mini_is_here_with_a20_pro_chip_and_acoustic_display_speakers_-news-75213.php"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "safeMarginResolution",
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
   },
   {
     "device": "iPhone 17e",
@@ -1142,11 +1203,7 @@
       "gemini"
     ],
     "coverDisplay": null,
-    "aiFields": [
-      "inAppBrowserResolution",
-      "logicalResolution",
-      "pixelRatio"
-    ]
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
     "device": "Google Pixel 11",
@@ -1163,11 +1220,7 @@
       "gemini"
     ],
     "coverDisplay": null,
-    "aiFields": [
-      "inAppBrowserResolution",
-      "logicalResolution",
-      "pixelRatio"
-    ]
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
     "device": "Google Pixel 11 Pro",
@@ -1184,11 +1237,7 @@
       "gemini"
     ],
     "coverDisplay": null,
-    "aiFields": [
-      "inAppBrowserResolution",
-      "logicalResolution",
-      "pixelRatio"
-    ]
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
     "device": "Google Pixel 11 Pro Fold",
@@ -1232,11 +1281,23 @@
       "gemini"
     ],
     "coverDisplay": null,
-    "aiFields": [
-      "inAppBrowserResolution",
-      "logicalResolution",
-      "pixelRatio"
-    ]
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "HMD T21",
+    "company": "HMD",
+    "releaseYear": 2024,
+    "screenResolution": "1200x2000",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "800x1277",
+    "logicalResolution": "800x1333",
+    "pixelRatio": 1.5,
+    "sources": [
+      "https://www.gsmarena.com/hmd_t21-13005.php",
+      "https://www.hmd.com/en_int/hmd-t-21/specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
     "device": "Honor Magic4 Pro",
@@ -1332,6 +1393,38 @@
       "https://www.gsmarena.com/honor_magic5_pro-review-2543p3.php",
       "https://www.devicespecifications.com/en/model/ecd35c13",
       "gemini"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Honor Pad 9",
+    "company": "Honor",
+    "releaseYear": 2023,
+    "screenResolution": "1600x2560",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "800x1224",
+    "logicalResolution": "800x1280",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/honor_pad_9-12756.php",
+      "https://www.notebookcheck.net/Honor-Pad-9.817066.0.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Honor Pad X9",
+    "company": "Honor",
+    "releaseYear": 2023,
+    "screenResolution": "1200x2000",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "800x1277",
+    "logicalResolution": "800x1333",
+    "pixelRatio": 1.5,
+    "sources": [
+      "https://www.gsmarena.com/honor_pad_x9-12404.php",
+      "https://www.notebookcheck.net/Honor-Pad-X9.749824.0.html"
     ],
     "coverDisplay": null,
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
@@ -1468,6 +1561,22 @@
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
+    "device": "Honor MagicPad 2",
+    "company": "Honor",
+    "releaseYear": 2024,
+    "screenResolution": "1920x3000",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "960x1444",
+    "logicalResolution": "960x1500",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/honor_magicpad_2_12_3-13205.php",
+      "https://www.notebookcheck.net/Honor-MagicPad-2-Tablet-Review-12-3-inch-144-Hz-OLED-price-cutter.896050.0.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
     "device": "Honor X8b",
     "company": "Honor",
     "releaseYear": 2024,
@@ -1563,11 +1672,7 @@
       "gemini"
     ],
     "coverDisplay": null,
-    "aiFields": [
-      "inAppBrowserResolution",
-      "logicalResolution",
-      "pixelRatio"
-    ]
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
     "device": "Honor 500 Pro",
@@ -1584,7 +1689,29 @@
       "gemini"
     ],
     "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Honor Magic V Flip 2",
+    "company": "Honor",
+    "releaseYear": 2025,
+    "screenResolution": "1232x2868",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "411x900",
+    "logicalResolution": "411x956",
+    "pixelRatio": 3,
+    "sources": [
+      "https://m.gsmarena.com/honor_magic_v_flip_2_5g-14080.php",
+      "https://www.91mobiles.com/honor-magic-v-flip-2-price-in-india?ty=specs"
+    ],
+    "coverDisplay": {
+      "screenResolution": "1092x1200",
+      "logicalResolution": "364x400",
+      "pixelRatio": 3
+    },
     "aiFields": [
+      "coverLogicalResolution",
+      "coverPixelRatio",
       "inAppBrowserResolution",
       "logicalResolution",
       "pixelRatio"
@@ -1638,6 +1765,38 @@
     "aiFields": null
   },
   {
+    "device": "Honor Magic8",
+    "company": "Honor",
+    "releaseYear": 2025,
+    "screenResolution": "1256x2760",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "419x864",
+    "logicalResolution": "419x920",
+    "pixelRatio": 3.0,
+    "sources": [
+      "https://m.gsmarena.com/honor_magic8_5g-14232.php",
+      "https://www.91mobiles.com/honor-magic-8-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Honor Magic8 Lite",
+    "company": "Honor",
+    "releaseYear": 2025,
+    "screenResolution": "1200x2640",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "400x824",
+    "logicalResolution": "400x880",
+    "pixelRatio": 3.0,
+    "sources": [
+      "https://m.gsmarena.com/honor_magic8_lite-ampp-14341.php",
+      "https://propakistani.pk/2025/12/09/honors-new-magic-8-lite-continues-the-brands-trend-of-giant-batteries/amp/"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
     "device": "Honor Magic8 Pro",
     "company": "Honor",
     "releaseYear": 2025,
@@ -1649,6 +1808,86 @@
     "sources": [
       "https://www.gsmarena.com/honor_magic8_pro_5g-14231.php",
       "gemini"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Honor MagicPad 3",
+    "company": "Honor",
+    "releaseYear": 2025,
+    "screenResolution": "2136x3200",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "1068x1544",
+    "logicalResolution": "1068x1600",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/honor_magicpad_3-14016.php",
+      "https://www.ubergizmo.com/2025/07/honor-magicpad-3/"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Honor Pad 10",
+    "company": "Honor",
+    "releaseYear": 2025,
+    "screenResolution": "1600x2560",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "800x1224",
+    "logicalResolution": "800x1280",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/honor_pad_10-13897.php",
+      "https://www.notebookcheck.net/Honor-Pad-10.1077170.0.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Honor Win",
+    "company": "Honor",
+    "releaseYear": 2025,
+    "screenResolution": "1272x2800",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "424x877",
+    "logicalResolution": "424x933",
+    "pixelRatio": 3.0,
+    "sources": [
+      "https://www.gsmarena.com/honor_win-14377.php",
+      "https://www.91mobiles.com/honor-win-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Honor 600",
+    "company": "Honor",
+    "releaseYear": 2026,
+    "screenResolution": "1264x2728",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "421x853",
+    "logicalResolution": "421x909",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.phonearena.com/phones/Honor-600_id12962",
+      "https://www.gsmarena.com/honor_600-review-2964.php"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Honor 600 Pro",
+    "company": "Honor",
+    "releaseYear": 2026,
+    "screenResolution": "1264x2728",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "421x853",
+    "logicalResolution": "421x909",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.phonearena.com/phones/Honor-600-Pro_id12963",
+      "https://www.mobiledokan.com/mobile/honor-600-pro-china/specification"
     ],
     "coverDisplay": null,
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
@@ -1681,6 +1920,22 @@
     ]
   },
   {
+    "device": "Honor Magic8 Pro Air",
+    "company": "Honor",
+    "releaseYear": 2026,
+    "screenResolution": "1216x2640",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "405x824",
+    "logicalResolution": "405x880",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.gsmarena.com/honor_magic8_pro_air_5g-14405.php",
+      "https://www.91mobiles.com/honor-magic8-pro-air-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
     "device": "Honor Magic8 RSR Porsche Design",
     "company": "Honor",
     "releaseYear": 2026,
@@ -1692,6 +1947,88 @@
     "sources": [
       "https://www.gsmarena.com/honor_magic8_rsr_porsche_design_5g-14429.php",
       "gemini"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Honor Magic9",
+    "company": "Honor",
+    "releaseYear": 2026,
+    "screenResolution": "1236x2664",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "412x832",
+    "logicalResolution": "412x888",
+    "pixelRatio": 3,
+    "sources": [
+      "https://propakistani.pk/2026/09/29/honor-magic9-series-launches-with-200mp-cameras-and-30000-rpm-cooling-fan/amp/",
+      "https://unbox.ph/?p=268098"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Honor Magic9 Pro Max",
+    "company": "Honor",
+    "releaseYear": 2026,
+    "screenResolution": "1320x2868",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "440x900",
+    "logicalResolution": "440x956",
+    "pixelRatio": 3,
+    "sources": [
+      "https://propakistani.pk/2026/09/29/honor-magic9-pro-max-arrives-with-8-elite-extreme-gen-6-and-500mm-lens/",
+      "https://nanoreview.net/en/phone/honor-magic-9-pro-max",
+      "https://www.huaweicentral.com/honor-magic-9-pro-max-debuts/amp/"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Honor Magic9 Super",
+    "company": "Honor",
+    "releaseYear": 2026,
+    "screenResolution": "1280x2788",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "427x873",
+    "logicalResolution": "427x929",
+    "pixelRatio": 3,
+    "sources": [
+      "https://propakistani.pk/2026/09/29/honor-magic9-series-launches-with-200mp-cameras-and-30000-rpm-cooling-fan/amp/",
+      "https://nanoreview.net/en/phone/honor-magic-9-super"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Honor MagicPad 4",
+    "company": "Honor",
+    "releaseYear": 2026,
+    "screenResolution": "1920x3000",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "960x1444",
+    "logicalResolution": "960x1500",
+    "pixelRatio": 2,
+    "sources": [
+      "https://fo.gsmarena.com/honor_magicpad4-14511.php",
+      "https://www.gadgetpilipinas.net/2026/08/honor-magicpad-4-12-3-price/",
+      "https://www.91mobiles.com/honor-magic-pad-4-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Honor Power 2",
+    "company": "Honor",
+    "releaseYear": 2026,
+    "screenResolution": "1200x2640",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "400x824",
+    "logicalResolution": "400x880",
+    "pixelRatio": 3.0,
+    "sources": [
+      "https://www.gsmarena.com/honor_power_2_5g-14364.php",
+      "https://www.fonearena.com/blog/472471/honor-power-2-price-specifications.html"
     ],
     "coverDisplay": null,
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
@@ -1857,6 +2194,54 @@
       "logicalResolution",
       "pixelRatio"
     ]
+  },
+  {
+    "device": "Huawei MatePad 11.5",
+    "company": "Huawei",
+    "releaseYear": 2023,
+    "screenResolution": "1440x2200",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "720x1044",
+    "logicalResolution": "720x1100",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/huawei_matepad_11_5-12420.php",
+      "https://www.notebookcheck.net/Huawei-MatePad-11-5-review-A-productive-tablet-at-a-low-price.746841.0.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Huawei MatePad Air",
+    "company": "Huawei",
+    "releaseYear": 2023,
+    "screenResolution": "1840x2800",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "920x1344",
+    "logicalResolution": "920x1400",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/huawei_matepad_air-12415.php",
+      "https://www.tuttoandroid.net/schede-tecniche/huawei-matepad-air_4022/"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Huawei MatePad Pro 13.2",
+    "company": "Huawei",
+    "releaseYear": 2023,
+    "screenResolution": "1920x2880",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "960x1384",
+    "logicalResolution": "960x1440",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/huawei_matepad_pro_13_2-12586.php",
+      "https://www.notebookcheck.net/Huawei-MatePad-Pro-13-2-review-Creative-tablet-with-high-precision-stylus.805229.0.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
     "device": "Huawei P60 Pro",
@@ -2082,6 +2467,22 @@
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
+    "device": "Huawei Mate 80",
+    "company": "Huawei",
+    "releaseYear": 2025,
+    "screenResolution": "1280x2832",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "427x888",
+    "logicalResolution": "427x944",
+    "pixelRatio": 3.0,
+    "sources": [
+      "https://m.gsmarena.com/huawei_mate_80_5g-14312.php",
+      "https://www.mobiledokan.com/mobile/huawei-mate-80/specification"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
     "device": "Huawei Mate 80 Pro",
     "company": "Huawei",
     "releaseYear": 2025,
@@ -2094,6 +2495,38 @@
       "https://en.wikipedia.org/wiki/Huawei_Mate_80",
       "https://www.techspecs.info/huawei-mate-80-pro/",
       "gemini"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Huawei Mate 80 Pro Max",
+    "company": "Huawei",
+    "releaseYear": 2025,
+    "screenResolution": "1320x2848",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "440x893",
+    "logicalResolution": "440x949",
+    "pixelRatio": 3.0,
+    "sources": [
+      "https://m.gsmarena.com/huawei_mate_80_pro_max-ampp-14310.php",
+      "https://www.mobiledokan.com/mobile/huawei-mate-80-pro-max/specification"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Huawei Mate 80 RS Ultimate",
+    "company": "Huawei",
+    "releaseYear": 2025,
+    "screenResolution": "1320x2848",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "440x893",
+    "logicalResolution": "440x949",
+    "pixelRatio": 3.0,
+    "sources": [
+      "https://m.gsmarena.com/huawei_mate_80_rs_ultimate_5g-14313.php",
+      "https://www.notebookcheck.net/Huawei-Mate-80-RS-Ultimate.1217142.0.html"
     ],
     "coverDisplay": null,
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
@@ -2126,6 +2559,22 @@
     ]
   },
   {
+    "device": "Huawei MatePad 11.5 (2026)",
+    "company": "Huawei",
+    "releaseYear": 2025,
+    "screenResolution": "1600x2456",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "800x1172",
+    "logicalResolution": "800x1228",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/huawei_matepad_11_5_(2026)-14375.php",
+      "https://consumer.huawei.com/cn/tablets/matepad-11-5-2026/specs/"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
     "device": "Huawei Pura 80 Pro",
     "company": "Huawei",
     "releaseYear": 2025,
@@ -2138,6 +2587,128 @@
       "https://consumer.huawei.com/en/phones/pura80-pro/specs/",
       "https://www.huaweicentral.com/huawei-pura-80-pro-top-features-specs-and-price-details/",
       "gemini"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Huawei Pura 80 Ultra",
+    "company": "Huawei",
+    "releaseYear": 2025,
+    "screenResolution": "1276x2848",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "425x893",
+    "logicalResolution": "425x949",
+    "pixelRatio": 3.0,
+    "sources": [
+      "https://m.gsmarena.com/huawei_pura_80_ultra_5g-13944.php",
+      "https://www.gsmarena.com/huawei_pura_80_ultra-review-2863.php"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Huawei Pura X",
+    "company": "Huawei",
+    "releaseYear": 2025,
+    "screenResolution": "1320x2120",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "440x651",
+    "logicalResolution": "440x707",
+    "pixelRatio": 3.0,
+    "sources": [
+      "https://www.91mobiles.com/huawei-pura-x-price-in-india?ty=specs",
+      "https://www.huaweicentral.com/huawei-pura-x-foldable-features-specifications-and-price/"
+    ],
+    "coverDisplay": {
+      "screenResolution": "980x980",
+      "logicalResolution": "327x327",
+      "pixelRatio": 3.0
+    },
+    "aiFields": [
+      "coverLogicalResolution",
+      "coverPixelRatio",
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
+    "device": "Huawei nova 14 Pro",
+    "company": "Huawei",
+    "releaseYear": 2025,
+    "screenResolution": "1224x2776",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "408x869",
+    "logicalResolution": "408x925",
+    "pixelRatio": 3.0,
+    "sources": [
+      "https://m.gsmarena.com/huawei_nova_14_pro_5g-13878.php",
+      "https://www.91mobiles.com/huawei-nova-14-pro-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Huawei nova 15",
+    "company": "Huawei",
+    "releaseYear": 2025,
+    "screenResolution": "1084x2412",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "361x748",
+    "logicalResolution": "361x804",
+    "pixelRatio": 3.0,
+    "sources": [
+      "https://www.gsmarena.com/huawei_nova_15_5g-14372.php",
+      "https://www.fonearena.com/blog/471768/huawei-nova-15-nova-15-pro-nova-15-ultra-price-specifications.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Huawei nova 15 Pro",
+    "company": "Huawei",
+    "releaseYear": 2025,
+    "screenResolution": "1320x2856",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "440x896",
+    "logicalResolution": "440x952",
+    "pixelRatio": 3.0,
+    "sources": [
+      "https://www.gsmarena.com/huawei_nova_15_pro_5g-14371.php",
+      "https://www.fonearena.com/blog/471768/huawei-nova-15-nova-15-pro-nova-15-ultra-price-specifications.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Huawei nova 15 Ultra",
+    "company": "Huawei",
+    "releaseYear": 2025,
+    "screenResolution": "1320x2856",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "440x896",
+    "logicalResolution": "440x952",
+    "pixelRatio": 3.0,
+    "sources": [
+      "https://www.gsmarena.com/huawei_nova_15_ultra_5g-14370.php",
+      "https://www.fonearena.com/blog/471768/huawei-nova-15-nova-15-pro-nova-15-ultra-price-specifications.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Huawei Mate 90 Pro Max",
+    "company": "Huawei",
+    "releaseYear": 2026,
+    "screenResolution": "1320x2848",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "440x893",
+    "logicalResolution": "440x949",
+    "pixelRatio": 3.0,
+    "sources": [
+      "https://propakistani.pk/2026/10/01/huawei-launches-its-most-powerful-smartphone-to-date/",
+      "https://www.91mobiles.com/huawei-mate-90-pro-max-price-in-india"
     ],
     "coverDisplay": null,
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
@@ -2167,6 +2738,22 @@
       "logicalResolution",
       "pixelRatio"
     ]
+  },
+  {
+    "device": "Huawei Pura 90",
+    "company": "Huawei",
+    "releaseYear": 2026,
+    "screenResolution": "1320x2856",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "440x896",
+    "logicalResolution": "440x952",
+    "pixelRatio": 3.0,
+    "sources": [
+      "https://m.gsmarena.com/huawei_pura_90_5g-14612.php",
+      "https://www.91mobiles.com/huawei-pura-90-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
     "device": "Huawei Pura 90 Pro",
@@ -2233,6 +2820,295 @@
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
+    "device": "Huawei nova 16",
+    "company": "Huawei",
+    "releaseYear": 2026,
+    "screenResolution": "1280x2800",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "427x877",
+    "logicalResolution": "427x933",
+    "pixelRatio": 3.0,
+    "sources": [
+      "https://www.gsmarena.com/huawei_nova_16_5g-14700.php",
+      "https://mobilemasr.com/en/blogs/huawei-nova-16-and-16-pro-official-2026"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Huawei nova 16 Pro",
+    "company": "Huawei",
+    "releaseYear": 2026,
+    "screenResolution": "1320x2856",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "440x896",
+    "logicalResolution": "440x952",
+    "pixelRatio": 3.0,
+    "sources": [
+      "https://www.gsmarena.com/huawei_nova_16_pro_5g-14699.php",
+      "https://mobilemasr.com/en/blogs/huawei-nova-16-and-16-pro-official-2026"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Lenovo Tab M10 Plus (3rd Gen)",
+    "company": "Lenovo",
+    "releaseYear": 2022,
+    "screenResolution": "1200x2000",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "800x1277",
+    "logicalResolution": "800x1333",
+    "pixelRatio": 1.5,
+    "sources": [
+      "https://www.gsmarena.com/lenovo_tab_m10_plus_(3rd_gen)-11711.php",
+      "https://psref.lenovo.com/syspool/Sys/PDF/Lenovo_Tablets/Tab_M10_Plus_3rd_Gen/Tab_M10_Plus_3rd_Gen_Spec.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Lenovo Tab P11 Pro (2nd Gen)",
+    "company": "Lenovo",
+    "releaseYear": 2022,
+    "screenResolution": "1536x2560",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "768x1224",
+    "logicalResolution": "768x1280",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/lenovo_tab_p11_pro_gen_2-11841.php",
+      "https://psref.lenovo.com/syspool/Sys/PDF/Lenovo_Tablets/Tab_P11_Pro_2nd_Gen/Tab_P11_Pro_2nd_Gen_Spec.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Lenovo Tab P11 (2nd Gen)",
+    "company": "Lenovo",
+    "releaseYear": 2023,
+    "screenResolution": "1200x2000",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "800x1277",
+    "logicalResolution": "800x1333",
+    "pixelRatio": 1.5,
+    "sources": [
+      "https://www.gsmarena.com/lenovo_tab_p11_gen_2-11842.php",
+      "https://psref.lenovo.com/syspool/Sys/PDF/Lenovo_Tablets/Tab_P11_2nd_Gen/Tab_P11_2nd_Gen_Spec.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Lenovo Tab P12",
+    "company": "Lenovo",
+    "releaseYear": 2023,
+    "screenResolution": "1840x2944",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "920x1416",
+    "logicalResolution": "920x1472",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/lenovo_tab_p12-12443.php",
+      "https://www.tuttoandroid.net/schede-tecniche/lenovo-tab-p12_4054/"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Lenovo Legion Tab (8.8, Gen 2)",
+    "company": "Lenovo",
+    "releaseYear": 2024,
+    "screenResolution": "1600x2560",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "800x1224",
+    "logicalResolution": "800x1280",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/lenovo_legion_tab-13266.php",
+      "https://www.fonearena.com/blog/429764/lenovo-legion-tab-price-india-specifications.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Lenovo Tab M11",
+    "company": "Lenovo",
+    "releaseYear": 2024,
+    "screenResolution": "1200x1920",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "800x1224",
+    "logicalResolution": "800x1280",
+    "pixelRatio": 1.5,
+    "sources": [
+      "https://www.gsmarena.com/lenovo_tab_m11-12783.php",
+      "https://psref.lenovo.com/syspool/Sys/PDF/Lenovo_Tablets/Tab_M11/Tab_M11_Spec.html",
+      "https://www.91mobiles.com/lenovo-tab-m11-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Lenovo Tab Plus",
+    "company": "Lenovo",
+    "releaseYear": 2024,
+    "screenResolution": "1200x2000",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "800x1277",
+    "logicalResolution": "800x1333",
+    "pixelRatio": 1.5,
+    "sources": [
+      "https://www.gsmarena.com/lenovo_tab_plus-13164.php",
+      "https://www.nextpit.de/lenovos-budget-tab-plus-tablet-verwandelt-sich-in-26-watt-lautsprecher"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Lenovo Idea Tab Plus",
+    "company": "Lenovo",
+    "releaseYear": 2025,
+    "screenResolution": "1600x2560",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "800x1224",
+    "logicalResolution": "800x1280",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/lenovo_idea_tab_plus_5g-14214.php",
+      "https://www.91mobiles.com/lenovo-idea-tab-plus-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Lenovo Idea Tab Pro",
+    "company": "Lenovo",
+    "releaseYear": 2025,
+    "screenResolution": "1840x2944",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "920x1416",
+    "logicalResolution": "920x1472",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/lenovo_idea_tab_pro-13733.php",
+      "https://www.91mobiles.com/hub/lenovo-idea-tab-pro-review/"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Lenovo Yoga Tab",
+    "company": "Lenovo",
+    "releaseYear": 2025,
+    "screenResolution": "2000x3200",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "1000x1544",
+    "logicalResolution": "1000x1600",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/lenovo_yoga_tab-14213.php",
+      "https://www.notebookcheck.net/Versatile-Lenovo-Yoga-Tab-hits-the-market-with-11-1-inch-144-Hz-display.1118023.0.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Lenovo Yoga Tab Plus",
+    "company": "Lenovo",
+    "releaseYear": 2025,
+    "screenResolution": "1840x2944",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "920x1416",
+    "logicalResolution": "920x1472",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/lenovo_yoga_tab_plus-13666.php",
+      "https://www.notebookcheck.net/Lenovo-Yoga-Tab-Plus-launches-globally-as-new-flagship-Android-tablet-to-rival-RedMagic-Nova-and-others.943298.0.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Lenovo Idea Tab Pro (Gen 2)",
+    "company": "Lenovo",
+    "releaseYear": 2026,
+    "screenResolution": "2190x3504",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "1095x1696",
+    "logicalResolution": "1095x1752",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/lenovo_idea_tab_pro_gen_2-14575.php",
+      "https://www.tuttoandroid.net/schede-tecniche/lenovo-idea-tab-pro-gen-2_5326/"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Lenovo Legion Tab (Gen 5)",
+    "company": "Lenovo",
+    "releaseYear": 2026,
+    "screenResolution": "1904x3040",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "952x1464",
+    "logicalResolution": "952x1520",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/lenovo_legion_y700_(gen_5)-14549.php",
+      "https://www.ubergizmo.com/2026/05/lenovo-legion-tab-gen-5-us/"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Lenovo Tab Plus (Gen 2)",
+    "company": "Lenovo",
+    "releaseYear": 2026,
+    "screenResolution": "1600x2560",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "800x1224",
+    "logicalResolution": "800x1280",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/lenovo_tab_plus_gen_2-14733.php",
+      "https://www.notebookcheck.net/Lenovo-s-Tab-Plus-Gen-2-tablet-launches-in-North-America-with-2-5K-120Hz-display-and-JBL-speakers.1344193.0.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Lenovo Yoga Tab (Gen 2)",
+    "company": "Lenovo",
+    "releaseYear": 2026,
+    "screenResolution": "2560x3840",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "1280x1864",
+    "logicalResolution": "1280x1920",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/lenovo_yoga_tab_gen_2-15017.php",
+      "https://www.notebookcheck.net/Lenovo-releases-premium-tablet-with-4K-144-Hz-display-Dimensity-9500s-and-11-000-mAh-battery.1391785.0.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Lenovo Yoga Tab Plus (Gen 2)",
+    "company": "Lenovo",
+    "releaseYear": 2026,
+    "screenResolution": "2560x3840",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "1280x1864",
+    "logicalResolution": "1280x1920",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/lenovo_yoga_tab_plus_gen_2-15011.php",
+      "https://www.notebookcheck.net/Lenovo-releases-flagship-Android-tablet-with-12-700mAh-battery-Snapdragon-8-Elite-and-4K-display.1390938.0.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
     "device": "Motorola Edge 30 Pro",
     "company": "Motorola",
     "releaseYear": 2022,
@@ -2244,6 +3120,38 @@
     "sources": [
       "https://www.gsmarena.com/motorola_edge_30_pro-11320.php",
       "gemini"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Motorola Moto Tab G62",
+    "company": "Motorola",
+    "releaseYear": 2022,
+    "screenResolution": "1200x2000",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "800x1277",
+    "logicalResolution": "800x1333",
+    "pixelRatio": 1.5,
+    "sources": [
+      "https://www.gsmarena.com/motorola_moto_tab_g62-11746.php",
+      "https://www.tuttoandroid.net/schede-tecniche/motorola-moto-tab-g62_2972/"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Motorola Moto Tab G70",
+    "company": "Motorola",
+    "releaseYear": 2022,
+    "screenResolution": "1200x2000",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "800x1277",
+    "logicalResolution": "800x1333",
+    "pixelRatio": 1.5,
+    "sources": [
+      "https://www.gsmarena.com/motorola_moto_tab_g70-11315.php",
+      "https://www.91mobiles.com/moto-tab-g70-price-in-india?ty=specs"
     ],
     "coverDisplay": null,
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
@@ -2468,6 +3376,38 @@
     ]
   },
   {
+    "device": "Motorola Edge (2025)",
+    "company": "Motorola",
+    "releaseYear": 2025,
+    "screenResolution": "1220x2712",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "412x859",
+    "logicalResolution": "412x915",
+    "pixelRatio": 3.0,
+    "sources": [
+      "https://m.gsmarena.com/motorola_edge_(2025)-13907.php",
+      "https://www.91mobiles.com/motorola-edge-2025-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Motorola Edge 60 Fusion",
+    "company": "Motorola",
+    "releaseYear": 2025,
+    "screenResolution": "1220x2712",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "412x859",
+    "logicalResolution": "412x915",
+    "pixelRatio": 3.0,
+    "sources": [
+      "https://www.91mobiles.com/motorola-edge-60-fusion-price-in-india?ty=specs",
+      "https://mezha.ua/en/reviews/oglyad-motorola-edge-60-fusion-302001/"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
     "device": "Motorola Edge 60 Pro",
     "company": "Motorola",
     "releaseYear": 2025,
@@ -2513,6 +3453,283 @@
     ],
     "coverDisplay": null,
     "aiFields": null
+  },
+  {
+    "device": "Motorola Moto G57 Power",
+    "company": "Motorola",
+    "releaseYear": 2025,
+    "screenResolution": "1080x2400",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "360x744",
+    "logicalResolution": "360x800",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.gsmarena.com/motorola_moto_g57_power_5g-14282.php",
+      "https://www.91mobiles.com/moto-g57-power-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Motorola Moto G67 Power",
+    "company": "Motorola",
+    "releaseYear": 2025,
+    "screenResolution": "1080x2400",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "360x744",
+    "logicalResolution": "360x800",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.gsmarena.com/motorola_moto_g67_power_5g-14266.php",
+      "https://www.fonearena.com/blog/469533/moto-g67-power-review.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Motorola Moto Pad 60 Neo",
+    "company": "Motorola",
+    "releaseYear": 2025,
+    "screenResolution": "1600x2560",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "800x1224",
+    "logicalResolution": "800x1280",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/motorola_moto_pad_60_neo_5g-14140.php",
+      "https://www.notebookcheck.net/Motorola-Moto-Pad-60-Neo.1185195.0.html",
+      "https://www.91mobiles.com/moto-pad-60-neo-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Motorola Moto Pad 60 Pro",
+    "company": "Motorola",
+    "releaseYear": 2025,
+    "screenResolution": "1840x2944",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "920x1416",
+    "logicalResolution": "920x1472",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/motorola_moto_pad_60_pro-13802.php",
+      "https://www.91mobiles.com/moto-pad-60-pro-256gb-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Motorola Razr 60",
+    "company": "Motorola",
+    "releaseYear": 2025,
+    "screenResolution": "1080x2640",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "412x950",
+    "logicalResolution": "412x1006",
+    "pixelRatio": 2.625,
+    "sources": [
+      "https://www.91mobiles.com/motorola-razr-60-price-in-india?ty=specs",
+      "https://www.noypigeeks.com/?p=243083"
+    ],
+    "coverDisplay": {
+      "screenResolution": "1056x1066",
+      "logicalResolution": "402x406",
+      "pixelRatio": 2.625
+    },
+    "aiFields": [
+      "coverLogicalResolution",
+      "coverPixelRatio",
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
+    "device": "Motorola Razr 60 Ultra",
+    "company": "Motorola",
+    "releaseYear": 2025,
+    "screenResolution": "1224x2992",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "408x941",
+    "logicalResolution": "408x997",
+    "pixelRatio": 3,
+    "sources": [
+      "https://mezha.media/en/reviews/oglyad-motorola-razr-60-ultra-302489",
+      "https://www.multitronic.fi/en/products/4518638/motorola-razr-60-ultra-16-512-gt--puhelin--pantone-cabaret"
+    ],
+    "coverDisplay": {
+      "screenResolution": "1080x1272",
+      "logicalResolution": "360x424",
+      "pixelRatio": 3
+    },
+    "aiFields": [
+      "coverLogicalResolution",
+      "coverPixelRatio",
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
+    "device": "Motorola Edge (2026)",
+    "company": "Motorola",
+    "releaseYear": 2026,
+    "screenResolution": "1216x2640",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "405x824",
+    "logicalResolution": "405x880",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.gsmarena.com/motorola_edge_5g_(2026)-14705.php",
+      "https://www.phonescoop.com/phones/phone.php?p=7469"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Motorola Edge 70 Fusion",
+    "company": "Motorola",
+    "releaseYear": 2026,
+    "screenResolution": "1272x2772",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "424x868",
+    "logicalResolution": "424x924",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.gsmarena.com/motorola_edge_70_fusion_5g-14432.php",
+      "https://www.91mobiles.com/motorola-edge-70-fusion-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Motorola Edge 70 Plus",
+    "company": "Motorola",
+    "releaseYear": 2026,
+    "screenResolution": "1272x2772",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "424x868",
+    "logicalResolution": "424x924",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.gsmarena.com/motorola_edge_70_plus_5g-14920.php",
+      "https://itdaily.com/news/workplace/motorola-unveils-edge-70-plus-lots-of-megapixels-few-lenses/"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Motorola Edge 70 Pro",
+    "company": "Motorola",
+    "releaseYear": 2026,
+    "screenResolution": "1272x2772",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "424x868",
+    "logicalResolution": "424x924",
+    "pixelRatio": 3,
+    "sources": [
+      "https://m.gsmarena.com/motorola_edge_70_pro-review-2978.php",
+      "https://www.phonearena.com/phones/Motorola-Edge-70-Pro_id12990"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Motorola Edge 70 Pro+",
+    "company": "Motorola",
+    "releaseYear": 2026,
+    "screenResolution": "1272x2772",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "424x868",
+    "logicalResolution": "424x924",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.gsmarena.com/motorola_edge_70_pro+_5g-14702.php",
+      "https://www.etvbharat.com/amp/en/technology/motorola-edge-70-pro-plus-launched-in-india-price-specifications-offers-enn26060402828"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Motorola Moto G (2026)",
+    "company": "Motorola",
+    "releaseYear": 2026,
+    "screenResolution": "720x1604",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "360x746",
+    "logicalResolution": "360x802",
+    "pixelRatio": 2.0,
+    "sources": [
+      "https://www.gsmarena.com/motorola_moto_g_5g_(2026)-14138.php",
+      "https://www.91mobiles.com/moto-g-2026-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Motorola Moto G Play (2026)",
+    "company": "Motorola",
+    "releaseYear": 2026,
+    "screenResolution": "720x1604",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "360x746",
+    "logicalResolution": "360x802",
+    "pixelRatio": 2.0,
+    "sources": [
+      "https://www.gsmarena.com/motorola_moto_g_play_5g_(2026)-14139.php",
+      "https://www.phonescoop.com/phones/phone.php?p=7398"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Motorola Moto G Power (2026)",
+    "company": "Motorola",
+    "releaseYear": 2026,
+    "screenResolution": "1080x2388",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "360x740",
+    "logicalResolution": "360x796",
+    "pixelRatio": 3,
+    "sources": [
+      "https://m.gsmarena.com/motorola_moto_g_power_5g_(2026)-14359.php",
+      "https://www.phonearena.com/phones/compare/Motorola-Moto-G-2026,Motorola-Moto-G-Power-2026/phones/12870,12894"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Motorola Moto G Stylus (2026)",
+    "company": "Motorola",
+    "releaseYear": 2026,
+    "screenResolution": "1220x2712",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "412x859",
+    "logicalResolution": "412x915",
+    "pixelRatio": 3.0,
+    "sources": [
+      "https://fi.google.com/about/phones/moto-g-stylus-2026-specs",
+      "https://www.phonescoop.com/phones/phone.php?p=7451"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Motorola Moto G77",
+    "company": "Motorola",
+    "releaseYear": 2026,
+    "screenResolution": "1272x2772",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "424x868",
+    "logicalResolution": "424x924",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.gsmarena.com/motorola_moto_g77-14433.php",
+      "https://www.notebookcheck.net/Motorola-Moto-G77.1244069.0.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
     "device": "Motorola Razr 70",
@@ -2594,6 +3811,80 @@
       "logicalResolution",
       "pixelRatio"
     ]
+  },
+  {
+    "device": "Motorola Razr Fold",
+    "company": "Motorola",
+    "releaseYear": 2026,
+    "screenResolution": "2232x2484",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "850x890",
+    "logicalResolution": "850x946",
+    "pixelRatio": 2.625,
+    "sources": [
+      "https://m.gsmarena.com/motorola_razr_fold_is_official_gets_an_809inch_foldable_display-news-70973.php",
+      "https://www.uswitch.com/mobiles/reviews/motorola-razr-fold/"
+    ],
+    "coverDisplay": {
+      "screenResolution": "1080x2520",
+      "logicalResolution": "412x960",
+      "pixelRatio": 2.625
+    },
+    "aiFields": [
+      "coverLogicalResolution",
+      "coverPixelRatio",
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
+    "device": "Motorola Signature",
+    "company": "Motorola",
+    "releaseYear": 2026,
+    "screenResolution": "1264x2780",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "421x871",
+    "logicalResolution": "421x927",
+    "pixelRatio": 3,
+    "sources": [
+      "https://m.gsmarena.com/motorola_signature_5g-14397.php",
+      "https://www.91mobiles.com/motorola-signature-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Nokia T10",
+    "company": "Nokia",
+    "releaseYear": 2022,
+    "screenResolution": "800x1280",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "602x906",
+    "logicalResolution": "602x962",
+    "pixelRatio": 1.33,
+    "sources": [
+      "https://www.gsmarena.com/nokia_t10-11669.php",
+      "https://www.hmd.com/en_au/nokia-t-10/specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Nokia T21",
+    "company": "Nokia",
+    "releaseYear": 2022,
+    "screenResolution": "1200x2000",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "800x1277",
+    "logicalResolution": "800x1333",
+    "pixelRatio": 1.5,
+    "sources": [
+      "https://www.gsmarena.com/nokia_t21-11823.php",
+      "https://www.hmd.com/en_gb/nokia-t-21/specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
     "device": "Nothing Phone 1",
@@ -2775,11 +4066,7 @@
       "gemini"
     ],
     "coverDisplay": null,
-    "aiFields": [
-      "inAppBrowserResolution",
-      "logicalResolution",
-      "pixelRatio"
-    ]
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
     "device": "Nothing Phone 4a Pro",
@@ -2795,11 +4082,7 @@
       "gemini"
     ],
     "coverDisplay": null,
-    "aiFields": [
-      "inAppBrowserResolution",
-      "logicalResolution",
-      "pixelRatio"
-    ]
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
     "device": "Nothing Phone 4b",
@@ -2815,11 +4098,87 @@
       "gemini"
     ],
     "coverDisplay": null,
-    "aiFields": [
-      "inAppBrowserResolution",
-      "logicalResolution",
-      "pixelRatio"
-    ]
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Nubia RedMagic Gaming Tablet",
+    "company": "Nubia",
+    "releaseYear": 2023,
+    "screenResolution": "1600x2560",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "800x1224",
+    "logicalResolution": "800x1280",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/zte_nubia_red_magic_tablet-12402.php",
+      "https://www.notebookcheck.net/RedMagic-Gaming-Tablet-New-gaming-tablet-debuts-in-China-with-powerful-hardware-combination.732189.0.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Nubia RedMagic Nova",
+    "company": "Nubia",
+    "releaseYear": 2024,
+    "screenResolution": "1800x2880",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "900x1384",
+    "logicalResolution": "900x1440",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/zte_nubia_red_magic_nova-13303.php",
+      "https://www.notebookcheck.net/RedMagic-Nova-gaming-tablet-makes-global-debut-with-a-competitive-price-tag.895218.0.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Nubia RedMagic 11 Pro",
+    "company": "Nubia",
+    "releaseYear": 2025,
+    "screenResolution": "1216x2688",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "405x840",
+    "logicalResolution": "405x896",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.gsmarena.com/zte_nubia_redmagic_11_pro_5g_int-14277.php",
+      "https://www.91mobiles.com/nubia-red-magic-11-pro-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Nubia Z80 Ultra",
+    "company": "Nubia",
+    "releaseYear": 2025,
+    "screenResolution": "1216x2688",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "405x840",
+    "logicalResolution": "405x896",
+    "pixelRatio": 3,
+    "sources": [
+      "https://m.gsmarena.com/zte_nubia_z80_ultra_5g-14247.php",
+      "https://www.91mobiles.com/nubia-z80-ultra-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Nubia RedMagic 11 Air",
+    "company": "Nubia",
+    "releaseYear": 2026,
+    "screenResolution": "1216x2688",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "405x840",
+    "logicalResolution": "405x896",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.gsmarena.com/zte_nubia_redmagic_11_air_5g-14430.php",
+      "https://www.91mobiles.com/nubia-red-magic-11-air-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
     "device": "OnePlus Nord 2T",
@@ -2936,6 +4295,54 @@
     "aiFields": null
   },
   {
+    "device": "OnePlus Pad",
+    "company": "OnePlus",
+    "releaseYear": 2023,
+    "screenResolution": "2000x2800",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "1000x1344",
+    "logicalResolution": "1000x1400",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/oneplus_pad-12112.php",
+      "https://en.wikipedia.org/wiki/OnePlus_Pad"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "OnePlus Pad Go",
+    "company": "OnePlus",
+    "releaseYear": 2023,
+    "screenResolution": "1720x2408",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "860x1148",
+    "logicalResolution": "860x1204",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/oneplus_pad_go-12614.php",
+      "https://www.oneplus.com/gr/oneplus-pad-go/specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "OnePlus 13",
+    "company": "OnePlus",
+    "releaseYear": 2024,
+    "screenResolution": "1440x3168",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "412x849",
+    "logicalResolution": "412x905",
+    "pixelRatio": 3.5,
+    "sources": [
+      "https://www.oneplus.com/uk/13/specs",
+      "https://www.91mobiles.com/oneplus-13-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
     "device": "OnePlus Nord 4",
     "company": "OnePlus",
     "releaseYear": 2024,
@@ -2962,6 +4369,39 @@
     "logicalResolution": "360x804",
     "pixelRatio": 3.0,
     "sources": ["https://en.wikipedia.org/wiki/OnePlus_Nord_CE4", "gemini"],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "OnePlus Pad 2",
+    "company": "OnePlus",
+    "releaseYear": 2024,
+    "screenResolution": "2120x3000",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "1060x1444",
+    "logicalResolution": "1060x1500",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/oneplus_pad_2-13210.php",
+      "https://www.oneplus.com/oneplus-pad-2/specs",
+      "https://en.wikipedia.org/wiki/OnePlus_Pad_2"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "OnePlus 13s",
+    "company": "OnePlus",
+    "releaseYear": 2025,
+    "screenResolution": "1216x2640",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "405x824",
+    "logicalResolution": "405x880",
+    "pixelRatio": 3,
+    "sources": [
+      "https://m.gsmarena.com/_13s_5g-13818.php",
+      "https://us.smartprix.com/mobiles/oneplus-13s-ppd1t3tj91ci"
+    ],
     "coverDisplay": null,
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
@@ -2995,6 +4435,22 @@
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
+    "device": "OnePlus Ace 6",
+    "company": "OnePlus",
+    "releaseYear": 2025,
+    "screenResolution": "1272x2800",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "424x877",
+    "logicalResolution": "424x933",
+    "pixelRatio": 3.0,
+    "sources": [
+      "https://www.gsmarena.com/oneplus_ace_6-14259.php",
+      "https://www.notebookcheck.net/OnePlus-Ace-6.1182249.0.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
     "device": "OnePlus Nord 5",
     "company": "OnePlus",
     "releaseYear": 2025,
@@ -3007,6 +4463,102 @@
       "https://www.91mobiles.com/oneplus-nord-5-price-in-india",
       "https://www.phonearena.com",
       "gemini"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "OnePlus Nord CE5",
+    "company": "OnePlus",
+    "releaseYear": 2025,
+    "screenResolution": "1080x2392",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "360x741",
+    "logicalResolution": "360x797",
+    "pixelRatio": 3.0,
+    "sources": [
+      "https://m.gsmarena.com/oneplus_nord_ce5_5g-13792.php",
+      "https://www.91mobiles.com/oneplus-nord-ce-5-5g-12gb-ram-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "OnePlus Pad 3",
+    "company": "OnePlus",
+    "releaseYear": 2025,
+    "screenResolution": "2400x3392",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "1200x1640",
+    "logicalResolution": "1200x1696",
+    "pixelRatio": 2,
+    "sources": [
+      "https://m.gsmarena.com/oneplus_pad_3_(global)-13881.php",
+      "https://www.91mobiles.com/oneplus-pad-3-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "OnePlus Pad Go 2",
+    "company": "OnePlus",
+    "releaseYear": 2025,
+    "screenResolution": "1980x2800",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "990x1344",
+    "logicalResolution": "990x1400",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/oneplus_pad_go_2_5g-14343.php",
+      "https://www.91mobiles.com/oneplus-pad-go-2-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "OnePlus Pad Lite",
+    "company": "OnePlus",
+    "releaseYear": 2025,
+    "screenResolution": "1200x1920",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "800x1224",
+    "logicalResolution": "800x1280",
+    "pixelRatio": 1.5,
+    "sources": [
+      "https://www.gsmarena.com/oneplus_pad_lite-13956.php",
+      "https://www.techadvisor.com/article/2855049/oneplus-pad-lite-review-almost-brilliant-budget-tablet.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "OnePlus 15T",
+    "company": "OnePlus",
+    "releaseYear": 2026,
+    "screenResolution": "1216x2640",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "405x824",
+    "logicalResolution": "405x880",
+    "pixelRatio": 3,
+    "sources": [
+      "https://m.gsmarena.com/oneplus_15t_5g-14385.php",
+      "https://www.ubergizmo.com/2026/03/oneplus-15t/"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "OnePlus 16",
+    "company": "OnePlus",
+    "releaseYear": 2026,
+    "screenResolution": "1272x2772",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "424x868",
+    "logicalResolution": "424x924",
+    "pixelRatio": 3.0,
+    "sources": [
+      "https://www.gsmarena.com/oneplus_16-14974.php",
+      "https://alfa.kz/node/14328/oneplus_predstavila_flagman_oneplus_16"
     ],
     "coverDisplay": null,
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
@@ -3026,11 +4578,55 @@
       "gemini"
     ],
     "coverDisplay": null,
-    "aiFields": [
-      "inAppBrowserResolution",
-      "logicalResolution",
-      "pixelRatio"
-    ]
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "OnePlus Nord CE6",
+    "company": "OnePlus",
+    "releaseYear": 2026,
+    "screenResolution": "1272x2772",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "424x868",
+    "logicalResolution": "424x924",
+    "pixelRatio": 3,
+    "sources": [
+      "https://gsmarena.com/oneplus_nord_ce6-review-2961.php",
+      "https://www.mobiledokan.com/mobile/oneplus-nord-ce6/specification"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "OnePlus Nord CE6 Lite",
+    "company": "OnePlus",
+    "releaseYear": 2026,
+    "screenResolution": "1080x2400",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "412x859",
+    "logicalResolution": "412x915",
+    "pixelRatio": 2.625,
+    "sources": [
+      "https://fo.gsmarena.com/oneplus_nord_ce6_lite_5g-14567.php",
+      "https://www.notebookcheck.net/OnePlus-Nord-CE-6-Lite.1310360.0.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "OnePlus Pad 4",
+    "company": "OnePlus",
+    "releaseYear": 2026,
+    "screenResolution": "2400x3392",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "1200x1640",
+    "logicalResolution": "1200x1696",
+    "pixelRatio": 2,
+    "sources": [
+      "https://m.gsmarena.com/_pad_4-14630.php",
+      "https://www.91mobiles.com/oneplus-pad-4-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
     "device": "Oppo Find N2",
@@ -3072,6 +4668,22 @@
     "sources": [
       "https://www.gsmarena.com/oppo_find_x5_pro-11236.php",
       "gemini"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Oppo Pad Air",
+    "company": "Oppo",
+    "releaseYear": 2022,
+    "screenResolution": "1200x2000",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "800x1277",
+    "logicalResolution": "800x1333",
+    "pixelRatio": 1.5,
+    "sources": [
+      "https://www.gsmarena.com/oppo_pad_air-11544.php",
+      "https://www.oppo.com/vn/accessories/oppo-pad-air/specs/"
     ],
     "coverDisplay": null,
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
@@ -3222,6 +4834,22 @@
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
+    "device": "Oppo Pad 2",
+    "company": "Oppo",
+    "releaseYear": 2023,
+    "screenResolution": "2000x2800",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "1000x1344",
+    "logicalResolution": "1000x1400",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/oppo_pad_2-12177.php",
+      "https://www.notebookcheck.net/Oppo-Pad-2-arrives-as-disguised-OnePlus-Pad-with-144-Hz-display-Oppo-Pencil-2-and-new-keyboard-case.702359.0.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
     "device": "Oppo Reno 10 Pro+",
     "company": "Oppo",
     "releaseYear": 2023,
@@ -3307,6 +4935,38 @@
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
+    "device": "Oppo Pad 3",
+    "company": "Oppo",
+    "releaseYear": 2024,
+    "screenResolution": "2000x2800",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "1000x1344",
+    "logicalResolution": "1000x1400",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/oppo_pad_3-13516.php",
+      "https://www.oppo.com/en/accessories/oppo-pad-3-matte-display-edition/specs/"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Oppo Pad Neo",
+    "company": "Oppo",
+    "releaseYear": 2024,
+    "screenResolution": "1720x2408",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "860x1148",
+    "logicalResolution": "860x1204",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/oppo_pad_neo-12796.php",
+      "https://www.oppo.com/en/accessories/oppo-pad-neo/specs/"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
     "device": "Oppo Reno 12 Pro",
     "company": "Oppo",
     "releaseYear": 2024,
@@ -3345,6 +5005,22 @@
     "aiFields": null
   },
   {
+    "device": "Oppo Find X9",
+    "company": "Oppo",
+    "releaseYear": 2025,
+    "screenResolution": "1256x2760",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "419x864",
+    "logicalResolution": "419x920",
+    "pixelRatio": 3,
+    "sources": [
+      "https://userguide.one.nz/oppo/find-x9-android-16/specifications/",
+      "https://www.91mobiles.com/oppo-find-x9-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
     "device": "Oppo Find X9 Pro",
     "company": "Oppo",
     "releaseYear": 2025,
@@ -3379,6 +5055,38 @@
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
+    "device": "Oppo Reno 14",
+    "company": "Oppo",
+    "releaseYear": 2025,
+    "screenResolution": "1256x2760",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "419x864",
+    "logicalResolution": "419x920",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.91mobiles.com/oppo-reno14-price-in-india?ty=specs",
+      "https://us.smartprix.com/mobiles/oppo_reno_14_vs_oppo_reno_14_pro_5g-cpd16yet8j4z_pd159386vd3.php"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Oppo Reno 14 Pro",
+    "company": "Oppo",
+    "releaseYear": 2025,
+    "screenResolution": "1272x2800",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "424x877",
+    "logicalResolution": "424x933",
+    "pixelRatio": 3,
+    "sources": [
+      "https://m.gsmarena.com/oppo_reno14_pro_5g-13865.php",
+      "https://www.91mobiles.com/oppo-reno14-pro-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
     "device": "Oppo Find N6",
     "company": "Oppo",
     "releaseYear": 2026,
@@ -3405,6 +5113,70 @@
     ]
   },
   {
+    "device": "Oppo Find X10 E",
+    "company": "Oppo",
+    "releaseYear": 2026,
+    "screenResolution": "1256x2760",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "419x864",
+    "logicalResolution": "419x920",
+    "pixelRatio": 3,
+    "sources": [
+      "https://gadgets.beebom.com/mobile/oppo-find-x10-e",
+      "https://www.kimovil.com/en/where-to-buy-oppo-find-x10-e"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Oppo Find X10 Pro Max",
+    "company": "Oppo",
+    "releaseYear": 2026,
+    "screenResolution": "1272x2772",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "424x868",
+    "logicalResolution": "424x924",
+    "pixelRatio": 3,
+    "sources": [
+      "https://propakistani.pk/2026/09/23/oppo-just-launched-a-flagship-phone-with-three-200mp-cameras/",
+      "https://unbox.ph/?p=267774"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Oppo Find X9 Ultra",
+    "company": "Oppo",
+    "releaseYear": 2026,
+    "screenResolution": "1440x3168",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "412x850",
+    "logicalResolution": "412x906",
+    "pixelRatio": 3.5,
+    "sources": [
+      "https://m.gsmarena.com/oppo_find_x9_ultra_5g-14548.php",
+      "https://techcabal.com/2026/04/24/oppo-find-x9-ultra-price-and-specs/"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Oppo Find X9s",
+    "company": "Oppo",
+    "releaseYear": 2026,
+    "screenResolution": "1256x2760",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "419x864",
+    "logicalResolution": "419x920",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.91mobiles.com/oppo-find-x9s-price-in-india?ty=specs",
+      "https://www.noypigeeks.com/?p=268235"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
     "device": "Oppo Reno 15",
     "company": "Oppo",
     "releaseYear": 2026,
@@ -3419,11 +5191,23 @@
       "gemini"
     ],
     "coverDisplay": null,
-    "aiFields": [
-      "inAppBrowserResolution",
-      "logicalResolution",
-      "pixelRatio"
-    ]
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Oppo Reno 15 F",
+    "company": "Oppo",
+    "releaseYear": 2026,
+    "screenResolution": "1080x2372",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "360x735",
+    "logicalResolution": "360x791",
+    "pixelRatio": 3,
+    "sources": [
+      "https://m.gsmarena.com/oppo_reno15_f_5g-14396.php",
+      "https://www.notebookcheck.net/Oppo-Reno15-F-5G.1232974.0.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
     "device": "Oppo Reno 15 Pro",
@@ -3439,11 +5223,56 @@
       "gemini"
     ],
     "coverDisplay": null,
-    "aiFields": [
-      "inAppBrowserResolution",
-      "logicalResolution",
-      "pixelRatio"
-    ]
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Oppo Reno 15 Pro Max",
+    "company": "Oppo",
+    "releaseYear": 2026,
+    "screenResolution": "1272x2772",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "424x868",
+    "logicalResolution": "424x924",
+    "pixelRatio": 3,
+    "sources": [
+      "https://m.gsmarena.com/oppo_reno15_pro_max_5g-14220.php",
+      "https://www.notebookcheck.net/Oppo-Reno15-Pro-Max-5G.1242051.0.html",
+      "https://www.91mobiles.com/oppo-reno15-pro-max-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Oppo Reno 16",
+    "company": "Oppo",
+    "releaseYear": 2026,
+    "screenResolution": "1216x2640",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "405x824",
+    "logicalResolution": "405x880",
+    "pixelRatio": 3,
+    "sources": [
+      "https://m.gsmarena.com/oppo_reno16_5g-14747.php",
+      "https://www.91mobiles.com/oppo-reno16-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Oppo Reno 16 Pro",
+    "company": "Oppo",
+    "releaseYear": 2026,
+    "screenResolution": "1216x2640",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "405x824",
+    "logicalResolution": "405x880",
+    "pixelRatio": 3,
+    "sources": [
+      "https://m.gsmarena.com/_reno16_pro_5g-14746.php",
+      "https://m.gsmarena.com/oppo_reno16_pro-review-2973.php"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
     "device": "Realme 10",
@@ -3471,6 +5300,22 @@
       "https://www.gsmarena.com/realme_gt2_pro-review-2388.php",
       "https://gsmchina.com/smartphones/realme-gt2-pro/",
       "gemini"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Realme Pad X",
+    "company": "Realme",
+    "releaseYear": 2022,
+    "screenResolution": "1200x2000",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "800x1277",
+    "logicalResolution": "800x1333",
+    "pixelRatio": 1.5,
+    "sources": [
+      "https://www.gsmarena.com/realme_pad_x-11552.php",
+      "https://www.realme.com/sg/realme-padx/specs"
     ],
     "coverDisplay": null,
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
@@ -3536,6 +5381,22 @@
     "logicalResolution": "413x924",
     "pixelRatio": 3.0,
     "sources": ["https://www.gsmarena.com/realme_gt3-12120.php", "gemini"],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Realme Pad 2",
+    "company": "Realme",
+    "releaseYear": 2023,
+    "screenResolution": "1200x2000",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "800x1277",
+    "logicalResolution": "800x1333",
+    "pixelRatio": 1.5,
+    "sources": [
+      "https://www.gsmarena.com/realme_pad_2-12426.php",
+      "https://www.fonearena.com/blog/399563/realme-pad-2-price-india-specifications.html"
+    ],
     "coverDisplay": null,
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
@@ -3633,6 +5494,38 @@
     "aiFields": null
   },
   {
+    "device": "Realme 15",
+    "company": "Realme",
+    "releaseYear": 2025,
+    "screenResolution": "1280x2800",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "427x877",
+    "logicalResolution": "427x933",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.oled-info.com/realme-15-15-pro",
+      "https://www.91mobiles.com/realme-15-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Realme 15 Pro",
+    "company": "Realme",
+    "releaseYear": 2025,
+    "screenResolution": "1280x2800",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "427x877",
+    "logicalResolution": "427x933",
+    "pixelRatio": 3,
+    "sources": [
+      "https://m.gsmarena.com/realme_15_pro-ampp-14017.php",
+      "https://www.91mobiles.com/realme-15-pro-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
     "device": "Realme C85",
     "company": "Realme",
     "releaseYear": 2025,
@@ -3692,11 +5585,7 @@
       "gemini"
     ],
     "coverDisplay": null,
-    "aiFields": [
-      "inAppBrowserResolution",
-      "logicalResolution",
-      "pixelRatio"
-    ]
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
     "device": "Realme GT 8 Pro",
@@ -3715,6 +5604,38 @@
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
+    "device": "Realme P4 Pro",
+    "company": "Realme",
+    "releaseYear": 2025,
+    "screenResolution": "1280x2800",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "427x877",
+    "logicalResolution": "427x933",
+    "pixelRatio": 3,
+    "sources": [
+      "https://m.gsmarena.com/realme_p4_pro-ampp-14086.php",
+      "https://www.91mobiles.com/realme-p4-pro-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Realme 16",
+    "company": "Realme",
+    "releaseYear": 2026,
+    "screenResolution": "1080x2372",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "360x735",
+    "logicalResolution": "360x791",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.realme.com/my/realme-16-5g/specs",
+      "https://m.gsmarena.com/realme_16-14419.php"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
     "device": "Realme 16 Pro",
     "company": "Realme",
     "releaseYear": 2026,
@@ -3728,11 +5649,7 @@
       "gemini"
     ],
     "coverDisplay": null,
-    "aiFields": [
-      "inAppBrowserResolution",
-      "logicalResolution",
-      "pixelRatio"
-    ]
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
     "device": "Realme 16 Pro+",
@@ -3748,11 +5665,55 @@
       "gemini"
     ],
     "coverDisplay": null,
-    "aiFields": [
-      "inAppBrowserResolution",
-      "logicalResolution",
-      "pixelRatio"
-    ]
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Realme 16T",
+    "company": "Realme",
+    "releaseYear": 2026,
+    "screenResolution": "720x1570",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "360x729",
+    "logicalResolution": "360x785",
+    "pixelRatio": 2.0,
+    "sources": [
+      "https://www.gsmarena.com/realme_16t_5g-14674.php",
+      "https://www.91mobiles.com/realme-16t-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Realme Neo8",
+    "company": "Realme",
+    "releaseYear": 2026,
+    "screenResolution": "1272x2772",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "424x868",
+    "logicalResolution": "424x924",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.gsmarena.com/realme_neo8-14408.php",
+      "https://www.91mobiles.com/realme-neo-8-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Realme P4 Power",
+    "company": "Realme",
+    "releaseYear": 2026,
+    "screenResolution": "1280x2800",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "427x877",
+    "logicalResolution": "427x933",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.gsmarena.com/realme_p4_power_5g-14451.php",
+      "https://www.91mobiles.com/realme-p4-power-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
     "device": "Samsung Galaxy S22",
@@ -3791,6 +5752,73 @@
     ],
     "coverDisplay": null,
     "aiFields": null
+  },
+  {
+    "device": "Samsung Galaxy Tab A8",
+    "company": "Samsung",
+    "releaseYear": 2022,
+    "screenResolution": "1200x1920",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "800x1224",
+    "logicalResolution": "800x1280",
+    "pixelRatio": 1.5,
+    "sources": [
+      "https://www.gsmarena.com/samsung_galaxy_tab_a8_10_5_(2021)-11265.php",
+      "https://developer.samsung.com/galaxy-emulator-skin/galaxy-tab.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Samsung Galaxy Tab S8",
+    "company": "Samsung",
+    "releaseYear": 2022,
+    "screenResolution": "1600x2560",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "800x1224",
+    "logicalResolution": "800x1280",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/samsung_galaxy_tab_s8-11343.php",
+      "https://en.wikipedia.org/wiki/Samsung_Galaxy_Tab_S8",
+      "https://developer.samsung.com/galaxy-emulator-skin/galaxy-tab.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Samsung Galaxy Tab S8 Ultra",
+    "company": "Samsung",
+    "releaseYear": 2022,
+    "screenResolution": "1848x2960",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "924x1424",
+    "logicalResolution": "924x1480",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/samsung_galaxy_tab_s8_ultra-11274.php",
+      "https://en.wikipedia.org/wiki/Samsung_Galaxy_Tab_S8",
+      "https://developer.samsung.com/galaxy-emulator-skin/galaxy-tab.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Samsung Galaxy Tab S8+",
+    "company": "Samsung",
+    "releaseYear": 2022,
+    "screenResolution": "1752x2800",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "876x1344",
+    "logicalResolution": "876x1400",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/samsung_galaxy_tab_s8+-11342.php",
+      "https://en.wikipedia.org/wiki/Samsung_Galaxy_Tab_S8",
+      "https://developer.samsung.com/galaxy-emulator-skin/galaxy-tab.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
     "device": "Samsung Galaxy Z Flip4",
@@ -3897,6 +5925,40 @@
     "aiFields": null
   },
   {
+    "device": "Samsung Galaxy Tab A9",
+    "company": "Samsung",
+    "releaseYear": 2023,
+    "screenResolution": "800x1340",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "602x952",
+    "logicalResolution": "602x1008",
+    "pixelRatio": 1.33,
+    "sources": [
+      "https://www.gsmarena.com/samsung_galaxy_tab_a9-12616.php",
+      "https://en.wikipedia.org/wiki/Samsung_Galaxy_Tab_A9",
+      "https://developer.samsung.com/galaxy-emulator-skin/galaxy-tab.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Samsung Galaxy Tab A9+",
+    "company": "Samsung",
+    "releaseYear": 2023,
+    "screenResolution": "1200x1920",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "800x1224",
+    "logicalResolution": "800x1280",
+    "pixelRatio": 1.5,
+    "sources": [
+      "https://www.gsmarena.com/samsung_galaxy_tab_a9+-12617.php",
+      "https://en.wikipedia.org/wiki/Samsung_Galaxy_Tab_A9",
+      "https://1440px.com/screen-sizes/samsung-galaxy-tab-a9-plus/"
+    ],
+    "coverDisplay": null,
+    "aiFields": null
+  },
+  {
     "device": "Samsung Galaxy Tab S9",
     "company": "Samsung",
     "releaseYear": 2023,
@@ -3910,6 +5972,74 @@
       "https://developer.android.com/develop/ui/views/components/appbar",
       "https://web.dev/blog/viewport-units",
       "https://developer.mozilla.org/en-US/docs/Web/CSS/length#relative_length_units_based_on_viewport"
+    ],
+    "coverDisplay": null,
+    "aiFields": null
+  },
+  {
+    "device": "Samsung Galaxy Tab S9 FE",
+    "company": "Samsung",
+    "releaseYear": 2023,
+    "screenResolution": "1440x2304",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "720x1096",
+    "logicalResolution": "720x1152",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/samsung_galaxy_tab_s9_fe-12517.php",
+      "https://en.wikipedia.org/wiki/Samsung_Galaxy_Tab_S9",
+      "https://developer.samsung.com/galaxy-emulator-skin/galaxy-tab.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Samsung Galaxy Tab S9 FE+",
+    "company": "Samsung",
+    "releaseYear": 2023,
+    "screenResolution": "1600x2560",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "800x1224",
+    "logicalResolution": "800x1280",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/samsung_galaxy_tab_s9_fe+-12609.php",
+      "https://en.wikipedia.org/wiki/Samsung_Galaxy_Tab_S9",
+      "https://developer.samsung.com/galaxy-emulator-skin/galaxy-tab.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Samsung Galaxy Tab S9 Ultra",
+    "company": "Samsung",
+    "releaseYear": 2023,
+    "screenResolution": "1848x2960",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "924x1424",
+    "logicalResolution": "924x1480",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/samsung_galaxy_tab_s9_ultra-12217.php",
+      "https://en.wikipedia.org/wiki/Samsung_Galaxy_Tab_S9",
+      "https://1440px.com/screen-sizes/samsung-galaxy-tab-s9-ultra/"
+    ],
+    "coverDisplay": null,
+    "aiFields": null
+  },
+  {
+    "device": "Samsung Galaxy Tab S9+",
+    "company": "Samsung",
+    "releaseYear": 2023,
+    "screenResolution": "1752x2800",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "876x1344",
+    "logicalResolution": "876x1400",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/samsung_galaxy_tab_s9+-12440.php",
+      "https://en.wikipedia.org/wiki/Samsung_Galaxy_Tab_S9",
+      "https://1440px.com/screen-sizes/samsung-galaxy-tab-s9-plus/"
     ],
     "coverDisplay": null,
     "aiFields": null
@@ -4020,6 +6150,40 @@
     "aiFields": null
   },
   {
+    "device": "Samsung Galaxy Tab S10 Ultra",
+    "company": "Samsung",
+    "releaseYear": 2024,
+    "screenResolution": "1848x2960",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "924x1424",
+    "logicalResolution": "924x1480",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/samsung_galaxy_tab_s10_ultra-13362.php",
+      "https://en.wikipedia.org/wiki/Samsung_Galaxy_Tab_S10",
+      "https://1440px.com/screen-sizes/samsung-galaxy-tab-s10-ultra/"
+    ],
+    "coverDisplay": null,
+    "aiFields": null
+  },
+  {
+    "device": "Samsung Galaxy Tab S10+",
+    "company": "Samsung",
+    "releaseYear": 2024,
+    "screenResolution": "1752x2800",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "876x1344",
+    "logicalResolution": "876x1400",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/samsung_galaxy_tab_s10+-13363.php",
+      "https://en.wikipedia.org/wiki/Samsung_Galaxy_Tab_S10",
+      "https://1440px.com/screen-sizes/samsung-galaxy-tab-s10-plus/"
+    ],
+    "coverDisplay": null,
+    "aiFields": null
+  },
+  {
     "device": "Samsung Galaxy Z Flip6",
     "company": "Samsung",
     "releaseYear": 2024,
@@ -4062,6 +6226,51 @@
     "aiFields": ["coverLogicalResolution", "coverPixelRatio"]
   },
   {
+    "device": "Samsung Galaxy A17",
+    "company": "Samsung",
+    "releaseYear": 2025,
+    "screenResolution": "1080x2340",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "412x836",
+    "logicalResolution": "412x892",
+    "pixelRatio": 2.625,
+    "sources": ["https://www.gsmarena.com/samsung_galaxy_a17_5g-14041.php"],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Samsung Galaxy A36",
+    "company": "Samsung",
+    "releaseYear": 2025,
+    "screenResolution": "1080x2340",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "412x836",
+    "logicalResolution": "412x892",
+    "pixelRatio": 2.625,
+    "sources": [
+      "https://m.gsmarena.com/samsung_galaxy_a36-13497.php",
+      "https://en.wikipedia.org/wiki/Samsung_Galaxy_A36_5G"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Samsung Galaxy A56",
+    "company": "Samsung",
+    "releaseYear": 2025,
+    "screenResolution": "1080x2340",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "412x836",
+    "logicalResolution": "412x892",
+    "pixelRatio": 2.625,
+    "sources": [
+      "https://m.gsmarena.com/samsung_galaxy_a56-13603.php",
+      "https://www.91mobiles.com/samsung-galaxy-a56-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
     "device": "Samsung Galaxy S25",
     "company": "Samsung",
     "releaseYear": 2025,
@@ -4079,6 +6288,32 @@
     ],
     "coverDisplay": null,
     "aiFields": null
+  },
+  {
+    "device": "Samsung Galaxy S25 Edge",
+    "company": "Samsung",
+    "releaseYear": 2025,
+    "screenResolution": "1440x3120",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "412x835",
+    "logicalResolution": "412x891",
+    "pixelRatio": 3.5,
+    "sources": ["https://www.gsmarena.com/samsung_galaxy_s25_edge-13506.php"],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Samsung Galaxy S25 FE",
+    "company": "Samsung",
+    "releaseYear": 2025,
+    "screenResolution": "1080x2340",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "412x835",
+    "logicalResolution": "412x891",
+    "pixelRatio": 2.625,
+    "sources": ["https://www.gsmarena.com/samsung_galaxy_s25_fe_5g-14042.php"],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
     "device": "Samsung Galaxy S25 Ultra",
@@ -4118,6 +6353,118 @@
     "aiFields": null
   },
   {
+    "device": "Samsung Galaxy Tab A11",
+    "company": "Samsung",
+    "releaseYear": 2025,
+    "screenResolution": "800x1340",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "602x952",
+    "logicalResolution": "602x1008",
+    "pixelRatio": 1.33,
+    "sources": [
+      "https://www.gsmarena.com/samsung_galaxy_tab_a11-14141.php",
+      "https://en.wikipedia.org/wiki/Samsung_Galaxy_Tab_A11",
+      "https://developer.samsung.com/galaxy-emulator-skin/galaxy-tab.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Samsung Galaxy Tab A11+",
+    "company": "Samsung",
+    "releaseYear": 2025,
+    "screenResolution": "1200x1920",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "800x1224",
+    "logicalResolution": "800x1280",
+    "pixelRatio": 1.5,
+    "sources": [
+      "https://www.gsmarena.com/samsung_galaxy_tab_a11+-14192.php",
+      "https://en.wikipedia.org/wiki/Samsung_Galaxy_Tab_A11",
+      "https://developer.samsung.com/galaxy-emulator-skin/galaxy-tab.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Samsung Galaxy Tab S10 FE",
+    "company": "Samsung",
+    "releaseYear": 2025,
+    "screenResolution": "1440x2304",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "720x1096",
+    "logicalResolution": "720x1152",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/samsung_galaxy_tab_s10_fe-13761.php",
+      "https://en.wikipedia.org/wiki/Samsung_Galaxy_Tab_S10",
+      "https://developer.samsung.com/galaxy-emulator-skin/galaxy-tab.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Samsung Galaxy Tab S10 FE+",
+    "company": "Samsung",
+    "releaseYear": 2025,
+    "screenResolution": "1800x2880",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "900x1384",
+    "logicalResolution": "900x1440",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/samsung_galaxy_tab_s10_fe+-13760.php",
+      "https://en.wikipedia.org/wiki/Samsung_Galaxy_Tab_S10",
+      "https://developer.samsung.com/galaxy-emulator-skin/galaxy-tab.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Samsung Galaxy Tab S10 Lite",
+    "company": "Samsung",
+    "releaseYear": 2025,
+    "screenResolution": "1320x2112",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "880x1352",
+    "logicalResolution": "880x1408",
+    "pixelRatio": 1.5,
+    "sources": [
+      "https://www.gsmarena.com/samsung_galaxy_tab_s10_lite_5g-14059.php",
+      "https://en.wikipedia.org/wiki/Samsung_Galaxy_Tab_S10"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Samsung Galaxy Tab S11",
+    "company": "Samsung",
+    "releaseYear": 2025,
+    "screenResolution": "1600x2560",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "800x1224",
+    "logicalResolution": "800x1280",
+    "pixelRatio": 2,
+    "sources": ["https://www.gsmarena.com/samsung_galaxy_tab_s11_5g-14058.php"],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Samsung Galaxy Tab S11 Ultra",
+    "company": "Samsung",
+    "releaseYear": 2025,
+    "screenResolution": "1848x2960",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "924x1424",
+    "logicalResolution": "924x1480",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/samsung_galaxy_tab_s11_ultra_5g-14057.php"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
     "device": "Samsung Galaxy Z Flip7",
     "company": "Samsung",
     "releaseYear": 2025,
@@ -4140,6 +6487,31 @@
       "pixelRatio": 2.3
     },
     "aiFields": ["coverLogicalResolution", "coverPixelRatio"]
+  },
+  {
+    "device": "Samsung Galaxy Z Flip7 FE",
+    "company": "Samsung",
+    "releaseYear": 2025,
+    "screenResolution": "1080x2640",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "360x824",
+    "logicalResolution": "360x880",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.gsmarena.com/samsung_galaxy_z_flip7_fe_5g-13844.php"
+    ],
+    "coverDisplay": {
+      "screenResolution": "720x748",
+      "logicalResolution": "360x374",
+      "pixelRatio": 2
+    },
+    "aiFields": [
+      "coverLogicalResolution",
+      "coverPixelRatio",
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
   },
   {
     "device": "Samsung Galaxy Z Fold7",
@@ -4191,6 +6563,67 @@
       "logicalResolution",
       "pixelRatio"
     ]
+  },
+  {
+    "device": "Samsung Galaxy A07 5G",
+    "company": "Samsung",
+    "releaseYear": 2026,
+    "screenResolution": "720x1600",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "360x744",
+    "logicalResolution": "360x800",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/samsung_galaxy_a07_5g-14409.php",
+      "https://www.91mobiles.com/samsung-galaxy-a07-5g-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Samsung Galaxy A08",
+    "company": "Samsung",
+    "releaseYear": 2026,
+    "screenResolution": "720x1600",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "360x744",
+    "logicalResolution": "360x800",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/samsung_galaxy_a08-14938.php",
+      "https://gadgets.beebom.com/news/samsung-galaxy-a08-announced-specifications-features-pricing-availability"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Samsung Galaxy A18",
+    "company": "Samsung",
+    "releaseYear": 2026,
+    "screenResolution": "1080x2340",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "412x836",
+    "logicalResolution": "412x892",
+    "pixelRatio": 2.625,
+    "sources": [
+      "https://www.gsmarena.com/samsung_galaxy_a18-14941.php",
+      "https://en.wikipedia.org/wiki/Samsung_Galaxy_A18"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Samsung Galaxy A27",
+    "company": "Samsung",
+    "releaseYear": 2026,
+    "screenResolution": "1080x2340",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "412x836",
+    "logicalResolution": "412x892",
+    "pixelRatio": 2.625,
+    "sources": ["https://www.gsmarena.com/samsung_galaxy_a27_5g-14606.php"],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
     "device": "Samsung Galaxy A37",
@@ -4260,11 +6693,7 @@
       "gemini"
     ],
     "coverDisplay": null,
-    "aiFields": [
-      "inAppBrowserResolution",
-      "logicalResolution",
-      "pixelRatio"
-    ]
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
     "device": "Samsung Galaxy S26 Ultra",
@@ -4303,6 +6732,36 @@
     ],
     "coverDisplay": null,
     "aiFields": null
+  },
+  {
+    "device": "Samsung Galaxy Tab S12 Ultra",
+    "company": "Samsung",
+    "releaseYear": 2026,
+    "screenResolution": "1848x2960",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "924x1424",
+    "logicalResolution": "924x1480",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/samsung_galaxy_tab_s12_ultra_5g-14811.php"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Samsung Galaxy Tab S12+",
+    "company": "Samsung",
+    "releaseYear": 2026,
+    "screenResolution": "1752x2800",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "876x1344",
+    "logicalResolution": "876x1400",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/samsung_galaxy_tab_s12+_5g-14981.php"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
     "device": "Samsung Galaxy Z Flip8",
@@ -4574,11 +7033,55 @@
       "gemini"
     ],
     "coverDisplay": null,
-    "aiFields": [
-      "inAppBrowserResolution",
-      "logicalResolution",
-      "pixelRatio"
-    ]
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "TCL NxtPaper 11",
+    "company": "TCL",
+    "releaseYear": 2023,
+    "screenResolution": "1200x2000",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "800x1277",
+    "logicalResolution": "800x1333",
+    "pixelRatio": 1.5,
+    "sources": [
+      "https://www.gsmarena.com/tcl_nxtpaper_11-12145.php",
+      "https://www.tuttoandroid.net/schede-tecniche/tcl-nxtpaper-11_4037/"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "TCL Tab 10 Gen2",
+    "company": "TCL",
+    "releaseYear": 2023,
+    "screenResolution": "1200x2000",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "800x1277",
+    "logicalResolution": "800x1333",
+    "pixelRatio": 1.5,
+    "sources": [
+      "https://www.gsmarena.com/tcl_tab_10_gen2-12537.php",
+      "https://ca-en.tcl.com/products/tab-10-gen-2"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "TCL NxtPaper 11 Plus",
+    "company": "TCL",
+    "releaseYear": 2025,
+    "screenResolution": "1440x2200",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "720x1044",
+    "logicalResolution": "720x1100",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/tcl_nxtpaper_11_plus-13874.php",
+      "https://comparisontabl.es/tablets/tcl-nxtpaper-11-plus/"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
     "device": "Vivo X80 Pro",
@@ -4593,6 +7096,38 @@
       "https://www.gsmarena.com/vivo_x80_pro-review-2427p3.php",
       "https://gsmchina.com/smartphones/vivo-x80-pro/",
       "gemini"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Vivo Pad Air",
+    "company": "Vivo",
+    "releaseYear": 2023,
+    "screenResolution": "1840x2800",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "920x1344",
+    "logicalResolution": "920x1400",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/vivo_pad_air-12462.php",
+      "https://www.notebookcheck.net/Vivo-Pad-Air.754412.0.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Vivo Pad2",
+    "company": "Vivo",
+    "releaseYear": 2023,
+    "screenResolution": "1968x2800",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "984x1344",
+    "logicalResolution": "984x1400",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/vivo_pad2-12231.php",
+      "https://www.fonearena.com/blog/391526/vivo-pad-2-price-specifications.html"
     ],
     "coverDisplay": null,
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
@@ -4731,6 +7266,38 @@
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
+    "device": "Vivo Pad3",
+    "company": "Vivo",
+    "releaseYear": 2024,
+    "screenResolution": "1968x2800",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "984x1344",
+    "logicalResolution": "984x1400",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/vivo_pad3-13170.php",
+      "https://www.notebookcheck.net/Vivo-releases-new-mid-range-tablet-with-fast-display-and-high-end-hardware.853945.0.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Vivo Pad3 Pro",
+    "company": "Vivo",
+    "releaseYear": 2024,
+    "screenResolution": "2064x3096",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "1032x1492",
+    "logicalResolution": "1032x1548",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/vivo_pad3_pro-12901.php",
+      "https://www.gizchina.com/news/vivo-pad3-pro-launch"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
     "device": "Vivo V30 Pro",
     "company": "Vivo",
     "releaseYear": 2024,
@@ -4851,6 +7418,70 @@
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
+    "device": "Vivo iQOO Pad2 Pro",
+    "company": "Vivo",
+    "releaseYear": 2024,
+    "screenResolution": "2064x3096",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "1032x1492",
+    "logicalResolution": "1032x1548",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/vivo_iqoo_pad2_pro-13091.php",
+      "https://www.notebookcheck.net/Vivo-iQOO-Pad2-and-Pad2-Pro-launch-with-144-Hz-displays-flagship-tier-chipsets.843159.0.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Vivo Pad5 Pro",
+    "company": "Vivo",
+    "releaseYear": 2025,
+    "screenResolution": "2064x3096",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "1032x1492",
+    "logicalResolution": "1032x1548",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/vivo_pad5_pro-13808.php",
+      "https://www.fonearena.com/blog/451871/vivo-pad-5-pro-price-specifications-vivo-pad-se.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Vivo Pad5e",
+    "company": "Vivo",
+    "releaseYear": 2025,
+    "screenResolution": "1968x2800",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "984x1344",
+    "logicalResolution": "984x1400",
+    "pixelRatio": 2,
+    "sources": [
+      "https://m.gsmarena.com/vivo_pad5e-14226.php",
+      "https://www.notebookcheck.net/iQOO-Pad-5e-New-gaming-focused-tablet-launches-with-powerful-Qualcomm-Snapdragon-chipset.1142738.0.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Vivo S50 Pro mini",
+    "company": "Vivo",
+    "releaseYear": 2025,
+    "screenResolution": "1216x2640",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "405x824",
+    "logicalResolution": "405x880",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.gsmarena.com/vivo_s50_pro_mini_5g-14356.php",
+      "https://www.91mobiles.com/vivo-s50-pro-mini-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
     "device": "Vivo V50",
     "company": "Vivo",
     "releaseYear": 2025,
@@ -4860,6 +7491,80 @@
     "logicalResolution": "360x797",
     "pixelRatio": 3.0,
     "sources": ["https://en.wikipedia.org/wiki/Vivo_V50", "gemini"],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Vivo V60",
+    "company": "Vivo",
+    "releaseYear": 2025,
+    "screenResolution": "1080x2392",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "360x741",
+    "logicalResolution": "360x797",
+    "pixelRatio": 3.0,
+    "sources": [
+      "https://www.91mobiles.com/vivo-v60-price-in-india?ty=specs",
+      "https://www.noypigeeks.com/?p=255109"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Vivo X Fold5",
+    "company": "Vivo",
+    "releaseYear": 2025,
+    "screenResolution": "2200x2480",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "733x771",
+    "logicalResolution": "733x827",
+    "pixelRatio": 3.0,
+    "sources": [
+      "https://m.gsmarena.com/vivo_x_fold5_5g-13858.php",
+      "https://www.pinoytechnoguide.com/smartphones/vivo-x-fold5/amp"
+    ],
+    "coverDisplay": {
+      "screenResolution": "1172x2748",
+      "logicalResolution": "391x916",
+      "pixelRatio": 3.0
+    },
+    "aiFields": [
+      "coverLogicalResolution",
+      "coverPixelRatio",
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
+    "device": "Vivo X200 FE",
+    "company": "Vivo",
+    "releaseYear": 2025,
+    "screenResolution": "1216x2640",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "405x824",
+    "logicalResolution": "405x880",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.vivo.com/eu/products/param/x200-fe",
+      "https://www.91mobiles.com/vivo-x200-fe-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Vivo X300",
+    "company": "Vivo",
+    "releaseYear": 2025,
+    "screenResolution": "1216x2640",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "405x824",
+    "logicalResolution": "405x880",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.91mobiles.com/vivo-x300-price-in-india?ty=specs",
+      "https://bbs.vivo.com/in/thread/179839"
+    ],
     "coverDisplay": null,
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
@@ -4878,6 +7583,70 @@
     ],
     "coverDisplay": null,
     "aiFields": null
+  },
+  {
+    "device": "Vivo iQOO 15",
+    "company": "Vivo",
+    "releaseYear": 2025,
+    "screenResolution": "1440x3168",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "360x736",
+    "logicalResolution": "360x792",
+    "pixelRatio": 4.0,
+    "sources": [
+      "https://m.gsmarena.com/vivo_iqoo_15_5g-14198.php",
+      "https://tecnoblog.net/produtos/vivo-iqoo-15/"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Vivo iQOO Neo11",
+    "company": "Vivo",
+    "releaseYear": 2025,
+    "screenResolution": "1440x3168",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "360x736",
+    "logicalResolution": "360x792",
+    "pixelRatio": 4.0,
+    "sources": [
+      "https://www.gsmarena.com/vivo_iqoo_neo11_5g_(china)-14268.php",
+      "https://www.91mobiles.com/iqoo-neo-11-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Vivo V70",
+    "company": "Vivo",
+    "releaseYear": 2026,
+    "screenResolution": "1260x2750",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "420x861",
+    "logicalResolution": "420x917",
+    "pixelRatio": 3,
+    "sources": [
+      "https://m.gsmarena.com/vivo_v70-ampp-14505.php",
+      "https://www.91mobiles.com/vivo-v70-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Vivo V80",
+    "company": "Vivo",
+    "releaseYear": 2026,
+    "screenResolution": "1260x2750",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "420x861",
+    "logicalResolution": "420x917",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.91mobiles.com/vivo-v80-5g-price-in-india?ty=specs",
+      "https://propakistani.pk/?p=1094207"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
     "device": "Vivo X Fold6",
@@ -4907,6 +7676,22 @@
     ]
   },
   {
+    "device": "Vivo X300 FE",
+    "company": "Vivo",
+    "releaseYear": 2026,
+    "screenResolution": "1216x2640",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "405x824",
+    "logicalResolution": "405x880",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.91mobiles.com/vivo-x300-fe-price-in-india?ty=specs",
+      "https://www.phonearena.com/phones/vivo-X300-FE_id12969"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
     "device": "Vivo X300 Ultra",
     "company": "Vivo",
     "releaseYear": 2026,
@@ -4916,6 +7701,103 @@
     "logicalResolution": "360x792",
     "pixelRatio": 4.0,
     "sources": ["https://www.vivo.com/en/products/x300-ultra", "gemini"],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Vivo X300s",
+    "company": "Vivo",
+    "releaseYear": 2026,
+    "screenResolution": "1260x2800",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "360x744",
+    "logicalResolution": "360x800",
+    "pixelRatio": 3.5,
+    "sources": [
+      "https://www.91mobiles.com/vivo-x300s-price-in-india?ty=specs",
+      "https://propakistani.pk/2026/04/01/vivo-x300s-offers-big-battery-and-pro-level-camera-at-a-cheaper-price/amp/"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Vivo X500",
+    "company": "Vivo",
+    "releaseYear": 2026,
+    "screenResolution": "1260x2750",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "420x861",
+    "logicalResolution": "420x917",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.gsmarena.com/vivo_x500_x500_pro_x500_pro_max_handson-review-3001.php"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Vivo X500 Pro",
+    "company": "Vivo",
+    "releaseYear": 2026,
+    "screenResolution": "1216x2660",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "405x831",
+    "logicalResolution": "405x887",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.gsmarena.com/vivo_x500_x500_pro_x500_pro_max_handson-review-3001.php",
+      "https://www.gsmarena.com/vivo_x500_pro_5g-14950.php",
+      "https://www.notebookcheck.net/Vivo-X500-Pro-series-launches-with-new-flagship-SoC-tweaked-Zeiss-camera-setup-and-up-to-8-000mAh-battery.1404721.0.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Vivo X500 Pro Max",
+    "company": "Vivo",
+    "releaseYear": 2026,
+    "screenResolution": "1440x3168",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "360x736",
+    "logicalResolution": "360x792",
+    "pixelRatio": 4.0,
+    "sources": [
+      "https://www.gsmarena.com/vivo_x500_x500_pro_x500_pro_max_handson-review-3001.php",
+      "https://propakistani.pk/2026/09/22/vivo-x500-pro-series-launches-with-mediateks-first-2nm-dimensity-chip-and-200mp-zoom-lens/"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Vivo iQOO 15 Ultra",
+    "company": "Vivo",
+    "releaseYear": 2026,
+    "screenResolution": "1440x3168",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "360x736",
+    "logicalResolution": "360x792",
+    "pixelRatio": 4.0,
+    "sources": [
+      "https://fo.gsmarena.com/vivo_iqoo_15_ultra_5g-14445.php",
+      "https://www.91mobiles.com/iqoo-15-ultra-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Vivo iQOO 15R",
+    "company": "Vivo",
+    "releaseYear": 2026,
+    "screenResolution": "1260x2750",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "420x861",
+    "logicalResolution": "420x917",
+    "pixelRatio": 3,
+    "sources": [
+      "https://fo.gsmarena.com/vivo_iqoo_15r-14483.php",
+      "https://www.notebookcheck.net/Vivo-iQOO-15R.1247726.0.html",
+      "https://www.91mobiles.com/iqoo-15r-price-in-india?ty=specs"
+    ],
     "coverDisplay": null,
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
@@ -4971,6 +7853,22 @@
       "https://www.mi.com/global/product/redmi-note-11-pro/specs/",
       "https://en.wikipedia.org/wiki/Redmi_Note_11",
       "gemini"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Xiaomi Redmi Pad",
+    "company": "Xiaomi",
+    "releaseYear": 2022,
+    "screenResolution": "1200x2000",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "800x1277",
+    "logicalResolution": "800x1333",
+    "pixelRatio": 1.5,
+    "sources": [
+      "https://www.gsmarena.com/xiaomi_redmi_pad-11911.php",
+      "https://en.wikipedia.org/wiki/Redmi_Pad"
     ],
     "coverDisplay": null,
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
@@ -5042,6 +7940,54 @@
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
+    "device": "Xiaomi Pad 6",
+    "company": "Xiaomi",
+    "releaseYear": 2023,
+    "screenResolution": "1800x2880",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "900x1384",
+    "logicalResolution": "900x1440",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/xiaomi_pad_6-12237.php",
+      "https://en.wikipedia.org/wiki/Xiaomi_Pad_6"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Xiaomi Pad 6 Max 14",
+    "company": "Xiaomi",
+    "releaseYear": 2023,
+    "screenResolution": "1800x2880",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "900x1384",
+    "logicalResolution": "900x1440",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/xiaomi_pad_6_max_14-12463.php",
+      "https://en.wikipedia.org/wiki/Xiaomi_Pad_6"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Xiaomi Pad 6 Pro",
+    "company": "Xiaomi",
+    "releaseYear": 2023,
+    "screenResolution": "1800x2880",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "900x1384",
+    "logicalResolution": "900x1440",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/xiaomi_pad_6_pro-12238.php",
+      "https://en.wikipedia.org/wiki/Xiaomi_Pad_6"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
     "device": "Xiaomi Redmi 12",
     "company": "Xiaomi",
     "releaseYear": 2023,
@@ -5100,6 +8046,22 @@
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
+    "device": "Xiaomi Redmi Pad SE",
+    "company": "Xiaomi",
+    "releaseYear": 2023,
+    "screenResolution": "1200x1920",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "800x1224",
+    "logicalResolution": "800x1280",
+    "pixelRatio": 1.5,
+    "sources": [
+      "https://www.gsmarena.com/xiaomi_redmi_pad_se-12466.php",
+      "https://www.notebookcheck.net/Xiaomi-Redmi-Pad-SE.746631.0.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
     "device": "Xiaomi Mix Flip",
     "company": "Xiaomi",
     "releaseYear": 2024,
@@ -5124,6 +8086,70 @@
       "logicalResolution",
       "pixelRatio"
     ]
+  },
+  {
+    "device": "Xiaomi POCO Pad",
+    "company": "Xiaomi",
+    "releaseYear": 2024,
+    "screenResolution": "1600x2560",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "800x1224",
+    "logicalResolution": "800x1280",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/xiaomi_poco_pad-12953.php",
+      "https://www.notebookcheck.net/Xiaomi-Poco-Pad.854786.0.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Xiaomi Pad 6S Pro 12.4",
+    "company": "Xiaomi",
+    "releaseYear": 2024,
+    "screenResolution": "2032x3048",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "1016x1468",
+    "logicalResolution": "1016x1524",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/xiaomi_pad_6s_pro_12_4-12838.php",
+      "https://www.notebookcheck.net/Xiaomi-Pad-6S-Pro-review-Versatile-12-4-inch-tablet-with-outstanding-specs.839897.0.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Xiaomi Pad 7",
+    "company": "Xiaomi",
+    "releaseYear": 2024,
+    "screenResolution": "2136x3200",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "1068x1544",
+    "logicalResolution": "1068x1600",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/xiaomi_pad_7-13475.php",
+      "https://www.notebookcheck.net/Xiaomi-Pad-7-Review-Affordable-all-rounder-tablet-that-outclasses-the-Apple-iPad.998278.0.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Xiaomi Pad 7 Pro",
+    "company": "Xiaomi",
+    "releaseYear": 2024,
+    "screenResolution": "2136x3200",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "1068x1544",
+    "logicalResolution": "1068x1600",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/xiaomi_pad_7_pro-13474.php",
+      "https://www.notebookcheck.net/Xiaomi-Pad-7-Pro-review-An-affordable-tablet-with-fantastic-staying-power-and-a-superb-screen.958921.0.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
     "device": "Xiaomi Redmi 14C",
@@ -5158,6 +8184,67 @@
     "aiFields": null
   },
   {
+    "device": "Xiaomi Redmi Pad Pro",
+    "company": "Xiaomi",
+    "releaseYear": 2024,
+    "screenResolution": "1600x2560",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "800x1224",
+    "logicalResolution": "800x1280",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/xiaomi_redmi_pad_pro-12922.php",
+      "https://www.notebookcheck.net/Xiaomi-Redmi-Pad-Pro.854369.0.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Xiaomi 15 Ultra",
+    "company": "Xiaomi",
+    "releaseYear": 2025,
+    "screenResolution": "1440x3200",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "412x858",
+    "logicalResolution": "412x914",
+    "pixelRatio": 3.5,
+    "sources": [
+      "https://www.mi.com/uk/support/faq/details/KA-541616/",
+      "https://www.91mobiles.com/xiaomi-15-ultra-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Xiaomi 15T",
+    "company": "Xiaomi",
+    "releaseYear": 2025,
+    "screenResolution": "1280x2772",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "427x868",
+    "logicalResolution": "427x924",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.gsmarena.com/xiaomi_15t_5g-14177.php",
+      "https://www.91mobiles.com/xiaomi-15t-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Xiaomi 15T Pro",
+    "company": "Xiaomi",
+    "releaseYear": 2025,
+    "screenResolution": "1280x2772",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "427x868",
+    "logicalResolution": "427x924",
+    "pixelRatio": 3,
+    "sources": ["https://www.gsmarena.com/xiaomi_15t_pro_5g-14178.php"],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
     "device": "Xiaomi 17",
     "company": "Xiaomi",
     "releaseYear": 2025,
@@ -5172,11 +8259,7 @@
       "gemini"
     ],
     "coverDisplay": null,
-    "aiFields": [
-      "inAppBrowserResolution",
-      "logicalResolution",
-      "pixelRatio"
-    ]
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
     "device": "Xiaomi 17 Pro",
@@ -5194,6 +8277,42 @@
     ],
     "coverDisplay": null,
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Xiaomi 17 Pro Max",
+    "company": "Xiaomi",
+    "releaseYear": 2025,
+    "screenResolution": "1200x2608",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "412x840",
+    "logicalResolution": "412x896",
+    "pixelRatio": 2.91,
+    "sources": ["https://www.gsmarena.com/xiaomi_17_pro_max_5g-14181.php"],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Xiaomi Mix Flip 2",
+    "company": "Xiaomi",
+    "releaseYear": 2025,
+    "screenResolution": "1224x2912",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "408x915",
+    "logicalResolution": "408x971",
+    "pixelRatio": 3.0,
+    "sources": ["https://www.gsmarena.com/xiaomi_mix_flip_2_5g-13980.php"],
+    "coverDisplay": {
+      "screenResolution": "1208x1392",
+      "logicalResolution": "403x464",
+      "pixelRatio": 3.0
+    },
+    "aiFields": [
+      "coverLogicalResolution",
+      "coverPixelRatio",
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
   },
   {
     "device": "Xiaomi POCO F7",
@@ -5222,11 +8341,112 @@
       "gemini"
     ],
     "coverDisplay": null,
-    "aiFields": [
-      "inAppBrowserResolution",
-      "logicalResolution",
-      "pixelRatio"
-    ]
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Xiaomi POCO F8 Ultra",
+    "company": "Xiaomi",
+    "releaseYear": 2025,
+    "screenResolution": "1200x2608",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "412x840",
+    "logicalResolution": "412x896",
+    "pixelRatio": 2.91,
+    "sources": ["https://www.gsmarena.com/xiaomi_poco_f8_ultra_5g-14301.php"],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Xiaomi Pad 7 Ultra",
+    "company": "Xiaomi",
+    "releaseYear": 2025,
+    "screenResolution": "2136x3200",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "1068x1544",
+    "logicalResolution": "1068x1600",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/xiaomi_pad_7_ultra-13896.php",
+      "https://www.notebookcheck.net/Xiaomi-Pad-7-Ultra-officially-launches-with-new-Xring-O1-SoC-and-14-inch-OLED-display-rival-Samsung-Galaxy-Tab-S10-Ultra.1022346.0.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Xiaomi Pad 7S Pro 12.5",
+    "company": "Xiaomi",
+    "releaseYear": 2025,
+    "screenResolution": "2136x3200",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "1068x1544",
+    "logicalResolution": "1068x1600",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/xiaomi_pad_7s_pro_12_5-13968.php",
+      "https://www.notebookcheck.net/An-extremely-fast-12-6-inch-Android-tablet-at-a-top-price-Xiaomi-Pad-7S-Pro-review.1083816.0.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Xiaomi Pad 8",
+    "company": "Xiaomi",
+    "releaseYear": 2025,
+    "screenResolution": "2136x3200",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "1068x1544",
+    "logicalResolution": "1068x1600",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.mi.com/sg/product/xiaomi-pad-8/specs/",
+      "https://m.gsmarena.com/xiaomi_pad_8-14184.php"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Xiaomi Pad 8 Pro",
+    "company": "Xiaomi",
+    "releaseYear": 2025,
+    "screenResolution": "2136x3200",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "1068x1544",
+    "logicalResolution": "1068x1600",
+    "pixelRatio": 2,
+    "sources": ["https://www.gsmarena.com/xiaomi_pad_8_pro-14183.php"],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Xiaomi Redmi K90",
+    "company": "Xiaomi",
+    "releaseYear": 2025,
+    "screenResolution": "1156x2510",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "413x840",
+    "logicalResolution": "413x896",
+    "pixelRatio": 2.8,
+    "sources": [
+      "https://www.gsmarena.com/xiaomi_redmi_k90_5g-14280.php",
+      "https://www.91mobiles.com/xiaomi-redmi-k90-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Xiaomi Redmi K90 Pro Max",
+    "company": "Xiaomi",
+    "releaseYear": 2025,
+    "screenResolution": "1200x2608",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "412x840",
+    "logicalResolution": "412x896",
+    "pixelRatio": 2.91,
+    "sources": [
+      "https://www.gsmarena.com/xiaomi_redmi_k90_pro_max_5g-14252.php"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
     "device": "Xiaomi Redmi Note 14 Pro",
@@ -5245,6 +8465,21 @@
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
+    "device": "Xiaomi Redmi Note 15",
+    "company": "Xiaomi",
+    "releaseYear": 2025,
+    "screenResolution": "1080x2392",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "412x855",
+    "logicalResolution": "412x911",
+    "pixelRatio": 2.625,
+    "sources": [
+      "https://www.gsmarena.com/xiaomi_redmi_note_15_5g_(global)-14328.php"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
     "device": "Xiaomi Redmi Note 15 Pro",
     "company": "Xiaomi",
     "releaseYear": 2025,
@@ -5257,6 +8492,51 @@
       "https://www.mi.com/global/product/redmi-note-15-pro-5g/",
       "gemini"
     ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Xiaomi Redmi Pad 2",
+    "company": "Xiaomi",
+    "releaseYear": 2025,
+    "screenResolution": "1600x2560",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "800x1224",
+    "logicalResolution": "800x1280",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/xiaomi_redmi_pad_2-13908.php",
+      "https://www.notebookcheck.net/Xiaomi-Redmi-Pad-2.1063146.0.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Xiaomi Redmi Pad 2 Pro",
+    "company": "Xiaomi",
+    "releaseYear": 2025,
+    "screenResolution": "1600x2560",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "800x1224",
+    "logicalResolution": "800x1280",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/xiaomi_redmi_pad_2_pro-14174.php",
+      "https://www.notebookcheck.net/Xiaomi-Redmi-Pad-2-Pro.1178925.0.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Xiaomi 17 Max",
+    "company": "Xiaomi",
+    "releaseYear": 2026,
+    "screenResolution": "1200x2608",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "412x840",
+    "logicalResolution": "412x896",
+    "pixelRatio": 2.91,
+    "sources": ["https://www.gsmarena.com/xiaomi_17_max_5g-14667.php"],
     "coverDisplay": null,
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
@@ -5309,6 +8589,216 @@
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
+    "device": "Xiaomi 18 Fold",
+    "company": "Xiaomi",
+    "releaseYear": 2026,
+    "screenResolution": "1672x2364",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "836x1126",
+    "logicalResolution": "836x1182",
+    "pixelRatio": 2,
+    "sources": ["https://www.gsmarena.com/xiaomi_18_fold_5g-14931.php"],
+    "coverDisplay": {
+      "screenResolution": "1168x1712",
+      "logicalResolution": "389x571",
+      "pixelRatio": 3
+    },
+    "aiFields": [
+      "coverLogicalResolution",
+      "coverPixelRatio",
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
+    "device": "Xiaomi 18 Pro",
+    "company": "Xiaomi",
+    "releaseYear": 2026,
+    "screenResolution": "1120x2436",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "412x840",
+    "logicalResolution": "412x896",
+    "pixelRatio": 2.72,
+    "sources": [
+      "https://www.gsmarena.com/xiaomi_18_pro_5g-14959.php",
+      "https://www.gizmochina.com/2026/09/23/xiaomi-18-pro-and-18-pro-max-launched-specs-price/"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Xiaomi 18 Pro Max",
+    "company": "Xiaomi",
+    "releaseYear": 2026,
+    "screenResolution": "1208x2624",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "412x839",
+    "logicalResolution": "412x895",
+    "pixelRatio": 2.93,
+    "sources": ["https://www.gsmarena.com/xiaomi_18_pro_max_5g-14958.php"],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Xiaomi POCO F9 Pro",
+    "company": "Xiaomi",
+    "releaseYear": 2026,
+    "screenResolution": "1156x2510",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "413x840",
+    "logicalResolution": "413x896",
+    "pixelRatio": 2.8,
+    "sources": ["https://www.gsmarena.com/xiaomi_poco_f9_pro_5g-14877.php"],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Xiaomi POCO F9 Ultra",
+    "company": "Xiaomi",
+    "releaseYear": 2026,
+    "screenResolution": "1200x2608",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "412x840",
+    "logicalResolution": "412x896",
+    "pixelRatio": 2.91,
+    "sources": [
+      "https://propakistani.pk/2026/09/01/poco-f9-pro-and-ultra-launch-globally-with-flagship-power/",
+      "https://petapixel.com/2026/09/01/pocos-new-f9-ultra-goes-big-on-cameras-gaming-and-battery-life/"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Xiaomi POCO M8 Pro",
+    "company": "Xiaomi",
+    "releaseYear": 2026,
+    "screenResolution": "1280x2772",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "427x868",
+    "logicalResolution": "427x924",
+    "pixelRatio": 3,
+    "sources": [
+      "https://m.gsmarena.com/xiaomi_poco_m8_pro-ampp-14390.php",
+      "https://www.91mobiles.com/poco-m8-pro-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Xiaomi POCO X8 Pro",
+    "company": "Xiaomi",
+    "releaseYear": 2026,
+    "screenResolution": "1268x2756",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "423x863",
+    "logicalResolution": "423x919",
+    "pixelRatio": 3.0,
+    "sources": [
+      "https://www.gsmarena.com/xiaomi_poco_x8_pro_5g-14506.php",
+      "https://www.notebookcheck.net/Xiaomi-Poco-X8-Pro.1256160.0.html",
+      "https://www.91mobiles.com/poco-x8-pro-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Xiaomi POCO X8 Pro Max",
+    "company": "Xiaomi",
+    "releaseYear": 2026,
+    "screenResolution": "1280x2772",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "427x868",
+    "logicalResolution": "427x924",
+    "pixelRatio": 3,
+    "sources": [
+      "https://m.gsmarena.com/xiaomi_poco_x8_pro_max_5g-14507.php",
+      "https://www.91mobiles.com/poco-x8-pro-max-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Xiaomi Pad 9",
+    "company": "Xiaomi",
+    "releaseYear": 2026,
+    "screenResolution": "2136x3200",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "1068x1544",
+    "logicalResolution": "1068x1600",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/xiaomi_pad_9-14961.php",
+      "https://gadgets.beebom.com/news/xiaomi-pad-9-pad-9-pro-launched-in-china-key-specs-price-availability"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Xiaomi Pad 9 Pro",
+    "company": "Xiaomi",
+    "releaseYear": 2026,
+    "screenResolution": "2136x3200",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "1068x1544",
+    "logicalResolution": "1068x1600",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/xiaomi_pad_9_pro-14960.php",
+      "https://gadgets.beebom.com/news/xiaomi-pad-9-pad-9-pro-launched-in-china-key-specs-price-availability"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Xiaomi Redmi K Pad 2",
+    "company": "Xiaomi",
+    "releaseYear": 2026,
+    "screenResolution": "1880x3008",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "940x1448",
+    "logicalResolution": "940x1504",
+    "pixelRatio": 2,
+    "sources": [
+      "https://www.gsmarena.com/xiaomi_redmi_k_pad_2-pictures-14625.php",
+      "https://unbox.ph/gadget/redmi-k-pad-2/"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Xiaomi Redmi K90 Max",
+    "company": "Xiaomi",
+    "releaseYear": 2026,
+    "screenResolution": "1280x2772",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "427x868",
+    "logicalResolution": "427x924",
+    "pixelRatio": 3,
+    "sources": [
+      "https://fo.gsmarena.com/xiaomi_redmi_k90_max_5g-14618.php",
+      "https://www.91mobiles.com/xiaomi-redmi-k90-max-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Xiaomi Redmi Note 15 Pro+",
+    "company": "Xiaomi",
+    "releaseYear": 2026,
+    "screenResolution": "1280x2772",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "427x868",
+    "logicalResolution": "427x924",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.gsmarena.com/xiaomi_redmi_note_15_pro+_5g_(global)-14326.php",
+      "https://www.91mobiles.com/xiaomi-redmi-note-15-pro-plus-12gb-ram-price-in-india?ty=specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
     "device": "Xiaomi Redmi Note 17",
     "company": "Xiaomi",
     "releaseYear": 2026,
@@ -5323,11 +8813,7 @@
       "gemini"
     ],
     "coverDisplay": null,
-    "aiFields": [
-      "inAppBrowserResolution",
-      "logicalResolution",
-      "pixelRatio"
-    ]
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
     "device": "Xiaomi Redmi Note 17 Pro",
@@ -5344,11 +8830,7 @@
       "gemini"
     ],
     "coverDisplay": null,
-    "aiFields": [
-      "inAppBrowserResolution",
-      "logicalResolution",
-      "pixelRatio"
-    ]
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
     "device": "Xiaomi Redmi Note 17 Pro Max",
@@ -5365,10 +8847,6 @@
       "gemini"
     ],
     "coverDisplay": null,
-    "aiFields": [
-      "inAppBrowserResolution",
-      "logicalResolution",
-      "pixelRatio"
-    ]
+    "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   }
 ]

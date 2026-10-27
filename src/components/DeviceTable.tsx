@@ -112,16 +112,13 @@ export function DeviceTable({
   }, [devices, sortKey, sortDir]);
 
   return (
-    <div className="relative">
+    <div className="relative h-full">
       <div
         className={`pointer-events-none absolute inset-y-0 right-0 z-20 w-10 bg-gradient-to-l from-white to-transparent transition-opacity duration-200 md:hidden ${
           canScrollRight ? "opacity-100" : "opacity-0"
         }`}
       />
-      <div
-        ref={scrollRef}
-        className="max-h-[calc(100vh-180px)] w-full overflow-auto"
-      >
+      <div ref={scrollRef} className="h-full w-full overflow-auto">
         <table className="w-full min-w-[900px] border-collapse text-sm">
           <thead ref={theadRef} className="sticky top-0 z-10 bg-slate-100">
             <tr>

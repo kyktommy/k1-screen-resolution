@@ -75,7 +75,7 @@ export function App() {
   };
 
   return (
-    <div className="min-h-screen w-full bg-slate-50 px-4 py-6">
+    <div className="flex h-dvh w-full flex-col bg-slate-50 px-4 pt-6">
       <header className="mb-4">
         <h1 className="text-xl font-semibold text-slate-900">
           Device Screen Resolutions
@@ -132,7 +132,7 @@ export function App() {
         </span>
       </div>
 
-      <div className="w-full rounded-lg border border-slate-200 bg-white">
+      <div className="min-h-0 w-full flex-1 rounded-t-lg border border-b-0 border-slate-200 bg-white">
         <DeviceTable
           devices={filtered}
           sortKey={sortKey}

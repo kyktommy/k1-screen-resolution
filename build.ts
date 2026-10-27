@@ -8,4 +8,7 @@ await Bun.build({
   define: { "process.env.NODE_ENV": JSON.stringify("production") },
 });
 
-await Bun.write("./dist/data/device-resolutions.json", Bun.file("./data/device-resolutions.json"));
+await Bun.write(
+  "./dist/data/device-resolutions.json",
+  Bun.file("./data/device-resolutions.json"),
+);
