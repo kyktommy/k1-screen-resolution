@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { DeviceTable } from "./components/DeviceTable";
 import { SearchAutocomplete } from "./components/SearchAutocomplete";
 import { SimulationModal } from "./components/SimulationModal";
+import { ToolsDrawer } from "./components/ToolsDrawer";
 import {
   getDisplayName,
   matchesDeviceType,
@@ -75,11 +76,12 @@ export function App() {
   };
 
   return (
-    <div className="flex h-dvh w-full flex-col bg-slate-50 px-4 pt-6">
-      <header className="mb-4">
+    <div className="flex h-dvh w-full flex-col bg-slate-50 pt-[max(1.5rem,env(safe-area-inset-top))] pr-[max(1rem,env(safe-area-inset-right))] pb-[env(safe-area-inset-bottom)] pl-[max(1rem,env(safe-area-inset-left))]">
+      <header className="mb-4 flex flex-wrap items-center justify-between gap-3">
         <h1 className="text-xl font-semibold text-slate-900">
           Device Screen Resolutions
         </h1>
+        <ToolsDrawer />
       </header>
 
       <div className="mb-3 flex flex-wrap items-center gap-3">

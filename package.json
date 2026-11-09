@@ -6,13 +6,17 @@
     "dev": "bun --hot server.ts",
     "start": "NODE_ENV=production bun server.ts",
     "build": "bun build.ts",
+    "deploy": "rm -rf dist && bun run build && bunx wrangler pages deploy dist --project-name k1-screen-resolution --branch main --commit-dirty=true",
     "lint": "biome check .",
     "format": "biome format --write ."
   },
   "dependencies": {
     "@floating-ui/react": "^0.27.20",
+    "@tanstack/react-router": "1.170.18",
     "react": "^19.2.0",
-    "react-dom": "^19.2.0"
+    "react-dom": "^19.2.0",
+    "sonner": "^2.0.8",
+    "vaul": "^1.1.2"
   },
   "devDependencies": {
     "@biomejs/biome": "^1.9.4",

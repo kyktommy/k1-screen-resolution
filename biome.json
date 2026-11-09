@@ -11,5 +11,13 @@
       "correctness": { "useExhaustiveDependencies": "warn" }
     }
   },
+  "overrides": [
+    {
+      "include": ["src/foldDevice.css"],
+      "linter": {
+        "rules": { "correctness": { "noUnknownMediaFeatureName": "off" } }
+      }
+    }
+  ],
   "javascript": { "formatter": { "quoteStyle": "double" } }
 }

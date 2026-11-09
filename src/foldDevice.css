@@ -1,0 +1,135 @@
+/* Fold debugger: CSS-only readouts and env() overlay. Pure @media / env(), no JS involved. */
+
+.fold-css-seg::before {
+  content: "segments MQ: unknown feature / no match";
+  color: #b42318;
+}
+@media (horizontal-viewport-segments: 1) and (vertical-viewport-segments: 1) {
+  .fold-css-seg::before {
+    content: "segments MQ: 1 segment (not spanning)";
+    color: #0a7d32;
+  }
+}
+@media (horizontal-viewport-segments: 2) {
+  .fold-css-seg::before {
+    content: "segments MQ: 2 horizontal (side by side, vertical hinge)";
+    color: #0a7d32;
+  }
+}
+@media (vertical-viewport-segments: 2) {
+  .fold-css-seg::before {
+    content: "segments MQ: 2 vertical (stacked, horizontal hinge)";
+    color: #0a7d32;
+  }
+}
+
+.fold-css-posture::before {
+  content: "device-posture MQ: unknown feature / no match";
+  color: #b42318;
+}
+@media (device-posture: continuous) {
+  .fold-css-posture::before {
+    content: "device-posture MQ: continuous (flat open or closed)";
+    color: #0a7d32;
+  }
+}
+@media (device-posture: folded) {
+  .fold-css-posture::before {
+    content: "device-posture MQ: folded (book / laptop pose)";
+    color: #0a7d32;
+  }
+}
+
+.fold-css-spanning::before {
+  content: "legacy spanning MQ: unknown feature / no match";
+  color: #64748b;
+}
+@media (spanning: none) {
+  .fold-css-spanning::before {
+    content: "legacy spanning MQ: none";
+    color: #a15c07;
+  }
+}
+@media (spanning: single-fold-vertical) {
+  .fold-css-spanning::before {
+    content: "legacy spanning MQ: single-fold-vertical";
+    color: #a15c07;
+  }
+}
+@media (spanning: single-fold-horizontal) {
+  .fold-css-spanning::before {
+    content: "legacy spanning MQ: single-fold-horizontal";
+    color: #a15c07;
+  }
+}
+
+/* Filled = CSS env() segments, red = hinge gap. */
+.fold-env-seg,
+.fold-env-hinge {
+  position: fixed;
+  display: none;
+}
+.fold-env-seg.a {
+  background: rgb(37 99 235 / 0.14);
+}
+.fold-env-seg.b {
+  background: rgb(234 88 12 / 0.14);
+}
+.fold-env-hinge {
+  background: rgb(220 38 38 / 0.6);
+}
+@media (horizontal-viewport-segments: 2) {
+  .fold-env-seg,
+  .fold-env-hinge {
+    display: block;
+  }
+  .fold-env-seg.a {
+    left: env(viewport-segment-left 0 0);
+    top: env(viewport-segment-top 0 0);
+    width: env(viewport-segment-width 0 0);
+    height: env(viewport-segment-height 0 0);
+  }
+  .fold-env-seg.b {
+    left: env(viewport-segment-left 1 0);
+    top: env(viewport-segment-top 1 0);
+    width: env(viewport-segment-width 1 0);
+    height: env(viewport-segment-height 1 0);
+  }
+  /* hinge = gap between segments; min 2px so a 0px crease is still visible */
+  .fold-env-hinge {
+    top: 0;
+    bottom: 0;
+    left: env(viewport-segment-right 0 0);
+    width: max(
+      2px,
+      calc(env(viewport-segment-left 1 0) - env(viewport-segment-right 0 0))
+    );
+  }
+}
+@media (vertical-viewport-segments: 2) {
+  .fold-env-seg,
+  .fold-env-hinge {
+    display: block;
+  }
+  .fold-env-seg.a {
+    left: env(viewport-segment-left 0 0);
+    top: env(viewport-segment-top 0 0);
+    width: env(viewport-segment-width 0 0);
+    height: env(viewport-segment-height 0 0);
+  }
+  .fold-env-seg.b {
+    left: env(viewport-segment-left 0 1);
+    top: env(viewport-segment-top 0 1);
+    width: env(viewport-segment-width 0 1);
+    height: env(viewport-segment-height 0 1);
+  }
+  .fold-env-hinge {
+    left: 0;
+    right: 0;
+    top: env(viewport-segment-bottom 0 0);
+    height: max(
+      2px,
+      calc(env(viewport-segment-top 0 1) - env(viewport-segment-bottom 0 0))
+    );
+  }
+}
