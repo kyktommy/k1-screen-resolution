@@ -695,14 +695,14 @@
     "releaseYear": 2026,
     "screenResolution": "1878x2670",
     "safeMarginResolution": null,
-    "inAppBrowserResolution": "626x790",
-    "logicalResolution": "626x890",
+    "inAppBrowserResolution": "669x867",
+    "logicalResolution": "669x951",
     "pixelRatio": 3,
     "sources": [
       "https://www.apple.com/iphone-duo/specs/",
+      "https://webkit.org/blog/18486/webkit-features-for-safari-27-1/",
+      "https://viewport.al/guides/iphone-duo-viewport-size",
       "https://www.gsmarena.com/apple_iphone_duo_fold-13804.php",
-      "https://www.webmobilefirst.com/en/devices/apple-iphone-duo-unfolded-2026/",
-      "https://www.webmobilefirst.com/en/devices/apple-iphone-duo-folded-2026/",
       "https://web.dev/blog/viewport-units",
       "https://developer.mozilla.org/en-US/docs/Web/CSS/length#relative_length_units_based_on_viewport"
     ],
@@ -713,10 +713,7 @@
     },
     "aiFields": [
       "coverLogicalResolution",
-      "coverPixelRatio",
-      "inAppBrowserResolution",
-      "logicalResolution",
-      "pixelRatio"
+      "coverPixelRatio"
     ]
   },
   {
@@ -1893,6 +1890,69 @@
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
+    "device": "Honor 700",
+    "company": "Honor",
+    "releaseYear": 2026,
+    "screenResolution": "1264x2728",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "421x853",
+    "logicalResolution": "421x909",
+    "pixelRatio": 3,
+    "sources": [
+      "https://technave.com/gadget/Honor-700-Price-in-Malaysia-Spec-47828.html",
+      "https://nanoreview.net/en/phone/honor-700",
+      "https://www.notebookcheck.net/Honor-officially-launches-9,000mAh-phones-with-dual-displays-and-Snapdragon-8-series-chipsets.1457668.0.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
+    "device": "Honor 700 Pro",
+    "company": "Honor",
+    "releaseYear": 2026,
+    "screenResolution": "1264x2728",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "421x853",
+    "logicalResolution": "421x909",
+    "pixelRatio": 3,
+    "sources": [
+      "https://technave.com/gadget/Honor-700-Pro-Price-in-Malaysia-Spec-47815.html",
+      "https://nanoreview.net/en/phone/honor-700-pro",
+      "https://www.talkandroid.com/536217-honor-700-pro-launch-snapdragon-8-gen-5-9000mah/"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
+    "device": "Honor 700S",
+    "company": "Honor",
+    "releaseYear": 2026,
+    "screenResolution": "1264x2728",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "421x853",
+    "logicalResolution": "421x909",
+    "pixelRatio": 3,
+    "sources": [
+      "https://technave.com/gadget/Honor-700S-Price-in-Malaysia-Spec-47829.html",
+      "https://nanoreview.net/en/phone/honor-700s",
+      "https://notebookcheck.net/9-000mAh-battery-dual-displays-and-200MP-camera-Honor-700S-officially-launches.1457672.0.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
     "device": "Honor Magic V6",
     "company": "Honor",
     "releaseYear": 2026,
@@ -2714,6 +2774,33 @@
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
+    "device": "Huawei Mate X8",
+    "company": "Huawei",
+    "releaseYear": 2026,
+    "screenResolution": "2340x2424",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "1170x1156",
+    "logicalResolution": "1170x1212",
+    "pixelRatio": 2,
+    "sources": [
+      "https://gizmochina.com/2026/11/24/huawei-mate-x8-launches-8-2-inch-kirin-9050-pro-6200mah-battery/",
+      "https://notebookcheck.net/Huawei-launches-Mate-X8-foldable-with-magnetic-tech-to-hide-the-crease-on-its-8-2-display.1458788.0.html",
+      "https://www.gsmarena.com/huawei_mate_x8_5g-15022.php"
+    ],
+    "coverDisplay": {
+      "screenResolution": "1132x2444",
+      "logicalResolution": "566x1222",
+      "pixelRatio": 2
+    },
+    "aiFields": [
+      "coverLogicalResolution",
+      "coverPixelRatio",
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
     "device": "Huawei Mate XT 2 Ultimate",
     "company": "Huawei",
     "releaseYear": 2026,
@@ -2818,6 +2905,33 @@
     ],
     "coverDisplay": null,
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Huawei Pura X Max",
+    "company": "Huawei",
+    "releaseYear": 2026,
+    "screenResolution": "1828x2584",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "609x805",
+    "logicalResolution": "609x861",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.gsmarena.com/huawei_pura_x_max_5g-14607.php",
+      "https://www.lowyat.net/2026/390318/huawei-pura-x-max-officially-launches-in-china/",
+      "https://gadgets.beebom.com/news/huawei-pura-x-max-global-launch-specs-features-price"
+    ],
+    "coverDisplay": {
+      "screenResolution": "1264x1848",
+      "logicalResolution": "421x616",
+      "pixelRatio": 3
+    },
+    "aiFields": [
+      "coverLogicalResolution",
+      "coverPixelRatio",
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
   },
   {
     "device": "Huawei nova 16",
@@ -3604,6 +3718,27 @@
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
+    "device": "Motorola Edge 70 Neo",
+    "company": "Motorola",
+    "releaseYear": 2026,
+    "screenResolution": "1272x2772",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "424x868",
+    "logicalResolution": "424x924",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.motorola.com/in/blogs/press-news/moto-edge-70-neo",
+      "https://nanoreview.net/en/phone/motorola-edge-70-neo",
+      "https://technave.com/gadget/Motorola-Edge-70-Neo-Price-in-Malaysia-Specs-47697.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
     "device": "Motorola Edge 70 Plus",
     "company": "Motorola",
     "releaseYear": 2026,
@@ -3853,6 +3988,28 @@
     ],
     "coverDisplay": null,
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Motorola Signature 27",
+    "company": "Motorola",
+    "releaseYear": 2026,
+    "screenResolution": "1272x2772",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "424x868",
+    "logicalResolution": "424x924",
+    "pixelRatio": 3,
+    "sources": [
+      "https://hothardware.com/reviews/motorola-signature-27-snapdragon-8-elite-extreme-gen-6-tandem-oled",
+      "https://www.neoteo.com/en/motorola-signature-27-display-specs-explained",
+      "https://www.gsmarena.com/motorola_signature_27-14955.php",
+      "https://www.techradar.com/sg/phones/motorola-phones/the-motorola-signature-27-is-the-most-advanced-smartphone-motorola-has-ever-created-and-its-powered-by-the-new-snapdragon-8-elite-extreme-gen-6-chipset"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
   },
   {
     "device": "Nokia T10",
@@ -4179,6 +4336,27 @@
     ],
     "coverDisplay": null,
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Nubia RedMagic 12 Pro",
+    "company": "Nubia",
+    "releaseYear": 2026,
+    "screenResolution": "1216x2688",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "405x840",
+    "logicalResolution": "405x896",
+    "pixelRatio": 3,
+    "sources": [
+      "https://global.redmagic.gg/pages/redmagic-12-pro",
+      "https://notebookcheck.net/RedMagic-12-Pro-launches-for-949-with-flagship-power-and-Steam-gaming.1440443.0.html",
+      "https://propakistani.pk/2026/10/16/red-magic-12-pro-is-a-gaming-pc-shrunk-into-a-smartphone/"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
   },
   {
     "device": "OnePlus Nord 2T",
@@ -4627,6 +4805,48 @@
     ],
     "coverDisplay": null,
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "OnePlus Turbo 7",
+    "company": "OnePlus",
+    "releaseYear": 2026,
+    "screenResolution": "1272x2772",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "424x868",
+    "logicalResolution": "424x924",
+    "pixelRatio": 3,
+    "sources": [
+      "https://gadgets.beebom.com/news/oneplus-turbo-7-series-launch-china-specifications-pricing-availability",
+      "https://nanoreview.net/en/phone/oneplus-turbo-7",
+      "https://technave.com/gadget/OnePlus-Turbo-7-Price-in-Malaysia-Spec-47895.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
+    "device": "OnePlus Turbo 7 Pro",
+    "company": "OnePlus",
+    "releaseYear": 2026,
+    "screenResolution": "1272x2772",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "424x868",
+    "logicalResolution": "424x924",
+    "pixelRatio": 3,
+    "sources": [
+      "https://nanoreview.net/en/phone/oneplus-turbo-7-pro",
+      "https://technave.com/gadget/OnePlus-Turbo-7-Pro-Price-in-Malaysia-Spec-47896.html",
+      "https://www.thetechoutlook.com/new-release/gadgets-release/mobile/oneplus-turbo-7-and-turbo-7-pro-launched-in-china-with-dimensity-7550-super-and-snapdragon-8-gen-5-chips-up-to-185hz-displays-and-up-to-10000-mah-batteries/"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
   },
   {
     "device": "Oppo Find N2",
@@ -5273,6 +5493,47 @@
     ],
     "coverDisplay": null,
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Oppo Reno 17",
+    "company": "Oppo",
+    "releaseYear": 2026,
+    "screenResolution": "1208x2624",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "403x819",
+    "logicalResolution": "403x875",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.gizmochina.com/2026/11/16/oppo-launches-reno-17-and-reno-17-pro-with-200mp-camera-and-rather-large-8000mah-battery/",
+      "https://gadgets.beebom.com/news/oppo-reno-17-reno-17-pro-launched-china-price-specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
+    "device": "Oppo Reno 17 Pro",
+    "company": "Oppo",
+    "releaseYear": 2026,
+    "screenResolution": "1216x2640",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "405x824",
+    "logicalResolution": "405x880",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.gsmarena.com/oppo_reno17_pro_5g_(china)-15024.php",
+      "https://www.gizmochina.com/2026/11/16/oppo-launches-reno-17-and-reno-17-pro-with-200mp-camera-and-rather-large-8000mah-battery/",
+      "https://gadgets.beebom.com/news/oppo-reno-17-reno-17-pro-launched-china-price-specs"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
   },
   {
     "device": "Realme 10",
@@ -7617,6 +7878,48 @@
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
+    "device": "Vivo S70",
+    "company": "Vivo",
+    "releaseYear": 2026,
+    "screenResolution": "1260x2750",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "420x861",
+    "logicalResolution": "420x917",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.thetechoutlook.com/new-release/gadgets-release/mobile/vivo-s70-and-s70-flagship-edition-launched-in-china-with-dimensity-8450-and-snapdragon-8s-gen-4-chips-144hz-oled-displays-and-8000-mah-batteries/",
+      "https://www.phonebunch.com/phone/vivo-s70-6200/",
+      "https://notebookcheck.net/Vivo-launches-new-smartphone-with-8-000-mAh-battery-144-Hz-AMOLED-display-and-50-MP-selfie-camera.1478749.0.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
+    "device": "Vivo S70 Flagship Edition",
+    "company": "Vivo",
+    "releaseYear": 2026,
+    "screenResolution": "1260x2750",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "420x861",
+    "logicalResolution": "420x917",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.noypigeeks.com/android/vivo-s70-flagship-edition/",
+      "https://91mobiles.com/hub/vivo-s70-flagship-edition-launched-china-price-specifications",
+      "https://www.thetechoutlook.com/new-release/gadgets-release/mobile/vivo-s70-and-s70-flagship-edition-launched-in-china-with-dimensity-8450-and-snapdragon-8s-gen-4-chips-144hz-oled-displays-and-8000-mah-batteries/"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
     "device": "Vivo V70",
     "company": "Vivo",
     "releaseYear": 2026,
@@ -7647,6 +7950,27 @@
     ],
     "coverDisplay": null,
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Vivo V80 FE",
+    "company": "Vivo",
+    "releaseYear": 2026,
+    "screenResolution": "1260x2750",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "420x861",
+    "logicalResolution": "420x917",
+    "pixelRatio": 3,
+    "sources": [
+      "https://gizmochina.com/2026/11/03/vivo-v80-fe-goes-official/",
+      "https://nanoreview.net/en/phone/vivo-v80-fe",
+      "https://technave.com/gadget/vivo-V80-FE-Price-in-Malaysia-Specs-47798.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
   },
   {
     "device": "Vivo X Fold6",
@@ -7800,6 +8124,48 @@
     ],
     "coverDisplay": null,
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Vivo iQOO 16",
+    "company": "Vivo",
+    "releaseYear": 2026,
+    "screenResolution": "1440x3168",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "360x736",
+    "logicalResolution": "360x792",
+    "pixelRatio": 4.0,
+    "sources": [
+      "https://www.fonearena.com/blog/493703/iqoo-16-price-specifications.html",
+      "https://technave.com/gadget/iQOO-16-Price-in-Malaysia-Specs-47880.html",
+      "https://www.gizmochina.com/2026/12/08/iqoo-16s-launches-iqoo-16-malaysia-snapdragon-8s-gen-4/"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
+    "device": "Vivo iQOO 16s",
+    "company": "Vivo",
+    "releaseYear": 2026,
+    "screenResolution": "1260x2750",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "420x861",
+    "logicalResolution": "420x917",
+    "pixelRatio": 3,
+    "sources": [
+      "https://technave.com/gadget/iQOO-16s-Price-in-Malaysia-Specs-47879.html",
+      "https://nanoreview.net/en/phone/vivo-iqoo-16s",
+      "https://www.gizmochina.com/2026/12/08/iqoo-16s-launches-iqoo-16-malaysia-snapdragon-8s-gen-4/"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
   },
   {
     "device": "Xiaomi 13",
@@ -8589,6 +8955,27 @@
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
   },
   {
+    "device": "Xiaomi 18",
+    "company": "Xiaomi",
+    "releaseYear": 2026,
+    "screenResolution": "1120x2436",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "412x840",
+    "logicalResolution": "412x896",
+    "pixelRatio": 2.72,
+    "sources": [
+      "https://nanoreview.net/en/phone/xiaomi-18",
+      "https://www.mobiledokan.com/mobile/xiaomi-18/specification",
+      "https://www.techadvisor.com/article/3310625/xiaomi-18-compact-flagship-phone-announced-in-china.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
+  },
+  {
     "device": "Xiaomi 18 Fold",
     "company": "Xiaomi",
     "releaseYear": 2026,
@@ -8765,6 +9152,27 @@
     ],
     "coverDisplay": null,
     "aiFields": ["inAppBrowserResolution", "logicalResolution", "pixelRatio"]
+  },
+  {
+    "device": "Xiaomi Redmi K100",
+    "company": "Xiaomi",
+    "releaseYear": 2026,
+    "screenResolution": "1280x2772",
+    "safeMarginResolution": null,
+    "inAppBrowserResolution": "427x868",
+    "logicalResolution": "427x924",
+    "pixelRatio": 3,
+    "sources": [
+      "https://www.gizmochina.com/2026/10/27/xiaomi-redmi-k100-launched-in-china-specs-price/",
+      "https://propakistani.pk/2026/10/28/xiaomi-launches-redmi-k100-with-flagship-chip-and-10000mah-battery-for-525/",
+      "https://www.phonebunch.com/news/redmi-k100-launch-price-specifications-cn_9801.html"
+    ],
+    "coverDisplay": null,
+    "aiFields": [
+      "inAppBrowserResolution",
+      "logicalResolution",
+      "pixelRatio"
+    ]
   },
   {
     "device": "Xiaomi Redmi K90 Max",
