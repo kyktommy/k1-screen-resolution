@@ -3,6 +3,7 @@ import index from "./index.html";
 Bun.serve({
   routes: {
     "/": index,
+    "/device-debug": index,
     "/fold-device": index,
     "/data/device-resolutions.json": () =>
       new Response(Bun.file("./data/device-resolutions.json")),

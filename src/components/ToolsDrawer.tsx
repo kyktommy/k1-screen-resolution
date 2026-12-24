@@ -3,6 +3,12 @@ import { Drawer } from "vaul";
 
 const TOOLS = [
   {
+    to: "/device-debug",
+    name: "Device Debugger",
+    description:
+      "Viewport sizes, CSS unit ↔ px converter, CSS / JS feature support, media queries, and device info.",
+  },
+  {
     to: "/fold-device",
     name: "Fold Device Debugger",
     description:

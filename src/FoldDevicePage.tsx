@@ -1,6 +1,18 @@
 import { Link } from "@tanstack/react-router";
-import { Fragment, type ReactNode, useEffect, useRef, useState } from "react";
+import { Fragment, useEffect, useRef, useState } from "react";
 import { Toaster, toast } from "sonner";
+import {
+  BUTTON,
+  Card,
+  DataTable,
+  Hint,
+  Section,
+  buildReport,
+  download,
+  rowsOf,
+  stamp,
+  yesNo,
+} from "./components/debugUi";
 import "./foldDevice.css";
 import {
   FEATURES,
@@ -11,137 +23,13 @@ import {
 } from "./lib/foldSnapshot";
 
 const LOG_MAX = 200;
-const BUTTON =
-  "rounded-md bg-white px-3 py-1.5 text-sm text-slate-700 shadow-sm hover:bg-slate-100";
 const OVERLAY_LABEL =
   "absolute rounded border border-slate-200 bg-white px-1 py-0.5 font-mono text-[11px] text-slate-900";
-
-const stamp = () => new Date().toISOString().replace(/[:.]/g, "-").slice(0, 19);
-const esc = (s: string) => s.replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`);
-
-function download({
-  name,
-  type,
-  text,
-}: { name: string; type: string; text: string }) {
-  const url = URL.createObjectURL(new Blob([text], { type }));
-  const a = Object.assign(document.createElement("a"), {
-    href: url,
-    download: name,
-  });
-  document.body.append(a);
-  a.click();
-  a.remove();
-  setTimeout(() => URL.revokeObjectURL(url), 1000);
-}
-
-// Report = the rendered <main> (minus live-only sections) + every same-origin stylesheet.
-function buildReport(main: HTMLElement) {
-  const clone = main.cloneNode(true) as HTMLElement;
-  for (const el of clone.querySelectorAll("[data-live-only]")) el.remove();
-  const css = Array.from(document.styleSheets)
-    .flatMap((sheet) => {
-      try {
-        return Array.from(sheet.cssRules, (r) => r.cssText);
-      } catch {
-        return [];
-      }
-    })
-    .join("\n");
-  return `<!doctype html><html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fold Support Snapshot</title><style>${css}</style></head>
-<body class="mx-auto max-w-6xl bg-slate-50 p-4">
-<h1 class="text-xl font-semibold text-slate-900">Fold support snapshot</h1>
-<p class="mb-4 text-xs text-slate-500">${esc(new Date().toISOString())} · ${esc(navigator.userAgent)}</p>
-${clone.outerHTML}</body></html>`;
-}
-
-const yesNo = (b: boolean) =>
-  b ? (
-    <span className="text-green-700">yes</span>
-  ) : (
-    <span className="text-red-700">no</span>
-  );
-const val = (v: unknown) =>
-  v === null || v === undefined ? (
-    <span className="text-red-700">—</span>
-  ) : (
-    String(v)
-  );
-
-type Row = { key: string; cells: ReactNode[] };
-const kvRows = (obj: Record<string, unknown>): Row[] =>
-  Object.entries(obj).map(([k, v]) => ({ key: k, cells: [k, val(v)] }));
-
-function DataTable({ head, rows }: { head: string[]; rows: Row[] }) {
-  return (
-    <table className="w-full border-collapse text-xs">
-      <thead>
-        <tr>
-          {head.map((h) => (
-            <th
-              key={h}
-              className="px-1.5 py-1 text-left font-medium text-slate-400"
-            >
-              {h}
-            </th>
-          ))}
-        </tr>
-      </thead>
-      <tbody>
-        {rows.map((row) => (
-          <tr key={row.key}>
-            {row.cells.map((cell, i) => (
-              <td
-                key={head[i]}
-                className={`border-t border-slate-100 px-1.5 py-1 align-top font-mono ${
-                  i === 0 ? "break-words" : "text-right"
-                }`}
-              >
-                {cell}
-              </td>
-            ))}
-          </tr>
-        ))}
-      </tbody>
-    </table>
-  );
-}
-
-function Card({
-  title,
-  wide,
-  liveOnly,
-  children,
-}: {
-  title: string;
-  wide?: boolean;
-  liveOnly?: boolean;
-  children: ReactNode;
-}) {
-  return (
-    <section
-      data-live-only={liveOnly || undefined}
-      className={`min-w-0 rounded-lg border border-slate-200 bg-white p-3 ${
-        wide ? "col-span-full" : ""
-      }`}
-    >
-      <h2 className="mb-2 text-xs font-medium tracking-wide text-slate-500 uppercase">
-        {title}
-      </h2>
-      {children}
-    </section>
-  );
-}
-
-const Hint = ({ children }: { children: ReactNode }) => (
-  <p className="mt-1.5 text-xs text-slate-500">{children}</p>
-);
 
 export function FoldDevicePage() {
   const [snap, setSnap] = useState(snapshot);
   const [log, setLog] = useState<LogEntry[]>([]);
+  const [filter, setFilter] = useState("");
   const [overlayOn, setOverlayOn] = useState(true);
   const mainRef = useRef<HTMLElement>(null);
 
@@ -251,9 +139,10 @@ export function FoldDevicePage() {
   };
 
   const { segments, hinge, source, legacyGetWindowSegments } = snap.segments;
+  const size = `${snap.viewport["window.innerWidth"]} × ${snap.viewport["window.innerHeight"]} @${snap.viewport.devicePixelRatio}x`;
 
   return (
-    <div className="min-h-dvh bg-slate-50 pt-[max(1.5rem,env(safe-area-inset-top))] pr-[max(1rem,env(safe-area-inset-right))] pb-[max(1.5rem,env(safe-area-inset-bottom))] pl-[max(1rem,env(safe-area-inset-left))]">
+    <div className="min-h-dvh bg-slate-50 pt-[max(1.5rem,env(safe-area-inset-top))] pr-[max(1rem,env(safe-area-inset-right))] pb-[max(3.5rem,env(safe-area-inset-bottom))] pl-[max(1rem,env(safe-area-inset-left))]">
       <header className="mb-4 flex flex-wrap items-center gap-2">
         <Link to="/" className={BUTTON}>
           ← Resolutions
@@ -261,6 +150,13 @@ export function FoldDevicePage() {
         <h1 className="mr-auto text-xl font-semibold text-slate-900">
           Fold Device Debugger
         </h1>
+        <input
+          type="search"
+          value={filter}
+          onChange={(e) => setFilter(e.target.value)}
+          placeholder="Filter rows…"
+          className="w-40 rounded-md border border-slate-300 bg-white px-2 py-1.5 text-sm focus:border-blue-400 focus:outline-none"
+        />
         <label
           className={`${BUTTON} inline-flex cursor-pointer items-center gap-1.5`}
         >
@@ -271,6 +167,13 @@ export function FoldDevicePage() {
           />
           Overlay
         </label>
+        <button
+          type="button"
+          className={BUTTON}
+          onClick={() => setSnap(snapshot())}
+        >
+          Refresh
+        </button>
         <button type="button" className={BUTTON} onClick={copyJSON}>
           Copy JSON
         </button>
@@ -295,7 +198,7 @@ export function FoldDevicePage() {
             download({
               name: `fold-report-${stamp()}.html`,
               type: "text/html",
-              text: buildReport(mainRef.current),
+              text: buildReport(mainRef.current, "Fold support snapshot"),
             })
           }
         >
@@ -310,48 +213,21 @@ export function FoldDevicePage() {
         ref={mainRef}
         className="grid grid-cols-[repeat(auto-fill,minmax(min(100%,340px),1fr))] gap-3"
       >
-        <Card title="Summary" wide>
-          <DataTable
-            head={["Item", "Value"]}
-            rows={[
-              {
-                key: "viewport",
-                cells: [
-                  "viewport",
-                  `${snap.viewport["window.innerWidth"]} × ${snap.viewport["window.innerHeight"]} @${snap.viewport.devicePixelRatio}x`,
-                ],
-              },
-              {
-                key: "segments",
-                cells: ["segments (JS)", val(segments?.length)],
-              },
-              {
-                key: "hinge",
-                cells: [
-                  "hinge",
-                  hinge
-                    ? `${hinge.orientation}, ${hinge.width ?? hinge.height}px`
-                    : val(null),
-                ],
-              },
-              {
-                key: "posture",
-                cells: ["device posture", val(snap.devicePosture)],
-              },
-              {
-                key: "orientation",
-                cells: [
-                  "orientation",
-                  val(snap.viewport["screen.orientation.type"]),
-                ],
-              },
-              {
-                key: "browser",
-                cells: ["browser", snap.userAgentData ?? snap.userAgent],
-              },
-            ]}
-          />
-        </Card>
+        <Section
+          title="Summary"
+          head={["Item", "Value"]}
+          filter={filter}
+          wide
+          rows={rowsOf({
+            viewport: size,
+            "segments (JS)": segments?.length,
+            hinge:
+              hinge && `${hinge.orientation}, ${hinge.width ?? hinge.height}px`,
+            "device posture": snap.devicePosture,
+            orientation: snap.viewport["screen.orientation.type"],
+            browser: snap.userAgentData ?? snap.userAgent,
+          })}
+        />
 
         <Card title="CSS-only readouts (no JS)" liveOnly>
           {["fold-css-seg", "fold-css-posture", "fold-css-spanning"].map(
@@ -407,62 +283,70 @@ export function FoldDevicePage() {
           )}
         </Card>
 
-        <Card title="Feature detection">
-          <DataTable
-            head={["API", "Supported"]}
-            rows={FEATURES.map(([k, , note]) => ({
-              key: k,
+        <Section
+          title="Feature detection"
+          head={["API", "Supported"]}
+          filter={filter}
+          nowrapKey={false}
+          rows={FEATURES.map(([k, , note]) => ({
+            key: k,
+            cells: [
+              <Fragment key="api">
+                {k}
+                {note && <Hint>{note}</Hint>}
+              </Fragment>,
+              yesNo(snap.features[k]),
+            ],
+          }))}
+        />
+
+        <Section
+          title="Media queries (matchMedia)"
+          head={["Query", "Known", "Matches"]}
+          filter={filter}
+          nowrapKey={false}
+          rows={Object.entries(snap.mediaQueries).map(
+            ([q, { known, matches }]) => ({
+              key: q,
               cells: [
-                <Fragment key="api">
-                  {k}
-                  {note && <Hint>{note}</Hint>}
-                </Fragment>,
-                yesNo(snap.features[k]),
+                q,
+                yesNo(known),
+                matches ? (
+                  <span key="matches" className="text-green-700">
+                    ✓
+                  </span>
+                ) : (
+                  "·"
+                ),
               ],
-            }))}
-          />
-        </Card>
+            }),
+          )}
+        />
 
-        <Card title="Media queries (matchMedia)">
-          <DataTable
-            head={["Query", "Known", "Matches"]}
-            rows={Object.entries(snap.mediaQueries).map(
-              ([q, { known, matches }]) => ({
-                key: q,
-                cells: [
-                  q,
-                  yesNo(known),
-                  matches ? (
-                    <span key="matches" className="text-green-700">
-                      ✓
-                    </span>
-                  ) : (
-                    "·"
-                  ),
-                ],
-              }),
-            )}
-          />
-        </Card>
-
-        <Card title="env() values">
-          <DataTable head={["env()", "px"]} rows={kvRows(snap.env)} />
+        <Section
+          title="env() values"
+          head={["env()", "px"]}
+          filter={filter}
+          rows={rowsOf(snap.env)}
+        >
           <Hint>
             — = not parsed or not defined (fallback used). Segment vars are
             usually defined only while spanning.
           </Hint>
-        </Card>
+        </Section>
 
-        <Card title="Viewport & screen">
-          <DataTable
-            head={["Property", "Value"]}
-            rows={kvRows(snap.viewport)}
-          />
-        </Card>
+        <Section
+          title="Viewport & screen"
+          filter={filter}
+          rows={rowsOf(snap.viewport)}
+        />
 
-        <Card title="Viewport units">
-          <DataTable head={["Property", "Value"]} rows={kvRows(snap.units)} />
-        </Card>
+        <Section
+          title="Viewport units → px"
+          head={["Length", "px"]}
+          filter={filter}
+          rows={rowsOf(snap.units)}
+        />
 
         <Card title="Event log (newest first)" wide>
           <ul className="max-h-80 overflow-auto font-mono text-xs">
@@ -520,9 +404,13 @@ export function FoldDevicePage() {
             </span>
           </div>
           <div className="fold-env-hinge" />
+          <div className="fixed bottom-[max(0.5rem,env(safe-area-inset-bottom))] left-1/2 -translate-x-1/2 rounded-full bg-slate-900/85 px-3 py-1 font-mono text-xs whitespace-nowrap text-white">
+            {size} · {segments?.length ?? "n/a"} seg ·{" "}
+            {snap.devicePosture ?? "no posture"}
+          </div>
         </div>
       )}
-      <Toaster position="bottom-center" />
+      <Toaster position="top-center" />
     </div>
   );
 }

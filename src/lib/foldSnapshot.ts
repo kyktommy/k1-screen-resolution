@@ -47,7 +47,7 @@ export const round = (n: number) =>
 const FALLBACK = "-12345px";
 let probeEl: HTMLDivElement | null = null;
 
-function probeLength(expr: string) {
+export function probeLength(expr: string) {
   if (!probeEl) {
     probeEl = document.createElement("div");
     probeEl.style.cssText =
@@ -63,7 +63,7 @@ function probeLength(expr: string) {
 const probeEnv = (name: string) => probeLength(`env(${name}, ${FALLBACK})`);
 
 // A media feature is "known" if either the query or its negation matches (unknown features match neither).
-const mqKnown = (q: string) =>
+export const mqKnown = (q: string) =>
   matchMedia(q).matches || matchMedia(`not all and ${q}`).matches;
 
 /* ---------- definitions ---------- */
@@ -233,7 +233,10 @@ function readSegments() {
   };
 }
 
-function readViewport(): Record<string, string | number | boolean | null> {
+export function readViewport(): Record<
+  string,
+  string | number | boolean | null
+> {
   const vv = window.visualViewport;
   const so = screen.orientation;
   return {
